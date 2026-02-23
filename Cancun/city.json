@@ -1,0 +1,134 @@
+{
+  "city_info": {
+    "city": "Cancun",
+    "country": "Mexico",
+    "region": "Mexico & Latin America",
+    "emoji": "🏖️",
+    "vibe": "Caribbean Turquoise Water, Grand Resorts, Beachfront Glamour",
+    "budget_note": "All-inclusive resorts offer great value — wide range of budgets"
+  },
+  "venues": [
+    {
+      "name": "Garza Blanca Cancun Wedding Venue | Luxury Weddings by TAFER",
+      "url": "https://weddings.taferresorts.com/resorts/garza-blanca-cancun",
+      "domain": "weddings.taferresorts.com",
+      "snippet": "<strong>Garza Blanca Cancun</strong> is a stunning resort complex that soaks in the atmosphere of Mexico’s Caribbean Sea. Our Cancun wedding planners offer bespoke wedding packages.",
+      "description": "Garza Blanca Cancun is a stunning resort complex that soaks in the atmosphere of Mexico’s Caribbean Sea. Our Cancun wedding planners offer bespoke wedding packages.",
+      "prices": [
+        "$1,766",
+        "From $1,766",
+        "Package From $254",
+        "$3,036",
+        "$4,307",
+        "$165"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        50
+      ],
+      "email": "",
+      "phone": "888 863 0256",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cancun/Garza_Blanca_Cancun_Wedding_Venue__Luxury_Wed",
+      "scraped_at": "2026-02-22T11:40:29.325171",
+      "status": "ok"
+    },
+    {
+      "name": "Cancun Destination Weddings & Packages | Destination Weddings",
+      "url": "https://www.destinationweddings.com/destinations/mexico/cancun",
+      "domain": "www.destinationweddings.com",
+      "snippet": "Plan the perfect wedding in Cancun. Explore all-inclusive resorts, stunning venues, and custom packages. Bring your dream destination wedding to life!",
+      "description": "Plan the perfect wedding in Cancun. Explore all-inclusive resorts, stunning venues, and custom packages. Bring your dream destination wedding to life!",
+      "prices": [
+        "$9,400",
+        "$10,000",
+        "$2,500",
+        "$500",
+        "$35,000",
+        "$2500",
+        "$8,910",
+        "$8,910,"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "50019699",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cancun/Cancun_Destination_Weddings__Packages__Destin",
+      "scraped_at": "2026-02-22T11:40:46.943713",
+      "status": "ok"
+    },
+    {
+      "name": "Private Estate Wedding Venues in Mexico - 0 Venue | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/private-estate-weddings/mexico/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Celebrate one of the biggest moments of your life at Zoëtry Villa Rolandi Isla Mujeres in Cancun! ... Winner of the 2018 Travelers’ Choice Award, Royalton Riviera Cancun, An Autograph Collection All-Inclusive Resort &amp; Casino offers an all-inclusive resort and spa that has modern luxury written all ove ... .Embrace the natural beauty of Mexico for your destination wedding at Dreams Bahia Mita Surf &amp; Spa Resort. ... Nobu Hotel Los Cabos&#x27; reputation precedes it, but in the best way possible.",
+      "description": "Find your dream wedding venue with Wedding Spot, the only site offering instant price estimates across thousands of wedding locations.",
+      "prices": [
+        "$3,868",
+        "Starting at $9,824",
+        "$18,006",
+        "Starting at $18,006",
+        "Starting at $3,868",
+        "$8,507"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cancun/Private_Estate_Wedding_Venues_in_Mexico_-_0_V",
+      "scraped_at": "2026-02-22T11:40:51.861851",
+      "status": "ok"
+    },
+    {
+      "name": "Cancun All Inclusive Destination Wedding | Hyatt Ziva Cancun",
+      "url": "https://www.resortsbyhyatt.com/ziva/ziva-cancun/weddings-all-inclusive",
+      "domain": "www.resortsbyhyatt.com",
+      "snippet": "Whether you envision an intimate ceremony just for two or a lavish affair for all your loved ones, our professional wedding specialists are on site to guide you from the day you book until the day you say “I do.” Our custom options and beautiful venues let you personalize the whole day, down to the last detail.",
+      "description": "Hyatt Ziva Cancun is the perfect paradise for your destination wedding, romantic honeymoon or unforgettable anniversary celebration. All-inclusive luxury.",
+      "prices": [
+        "$600"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        20,
+        40,
+        48
+      ],
+      "email": "CANIF-weddings@hyatt.com",
+      "phone": "800.935.2403",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cancun/Cancun_All_Inclusive_Destination_Wedding__Hya",
+      "scraped_at": "2026-02-22T11:40:59.931108",
+      "status": "ok"
+    }
+  ]
+}

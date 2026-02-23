@@ -1,0 +1,110 @@
+{
+  "city_info": {
+    "city": "Miami",
+    "country": "Florida, USA",
+    "region": "United States",
+    "emoji": "🌴",
+    "vibe": "Art Deco Glamour, Waterfront Luxury, South Beach Energy, Rooftop Bars",
+    "budget_note": "High-end market — luxury resorts and private estates dominate"
+  },
+  "venues": [
+    {
+      "name": "The 16 Best Luxury Wedding Venues for Rent in Miami, FL | Tagvenue USA",
+      "url": "https://www.tagvenue.com/us/hire/luxury-wedding-venues/miami",
+      "domain": "www.tagvenue.com",
+      "snippet": "For full venue hire, <strong>Hacienda Ramirez Cruz</strong> offers an exclusive experience where you and your guests can enjoy the entire space for your special event. With a capacity of up to 300 guests, our versatile venue is perfect for Check availability ...",
+      "description": "Tying the knot in Miami? Let us take the guesswork out of your search for the perfect space and take you through our list of the best luxury wedding venues.",
+      "prices": [
+        "$3000",
+        "from $9010",
+        "$200",
+        "from $200",
+        "from $450",
+        "$250",
+        "from $2000",
+        "from $18000",
+        "$40800",
+        "from $99",
+        "$60 per person"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10,
+        30,
+        140,
+        600
+      ],
+      "email": "",
+      "phone": "1 2 3 4 104",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Miami/The_16_Best_Luxury_Wedding_Venues_for_Rent_in",
+      "scraped_at": "2026-02-22T11:58:00.811095",
+      "status": "ok"
+    },
+    {
+      "name": "Winery/Vineyard/Brewery Wedding Venues in Florida - 2 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/winery-vineyard-brewery-weddings/florida/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "The best gift any venue can promise is to make you feel like a guest at your wedding. At PGA National Resort &amp; Spa, that’s our commitment to you. <strong>Starting at $21,595 for 50 Guests</strong> · Price venue · Price venue · Mayfair House Hotel &amp; Garden · Miami, FL | Miami ·",
+      "description": "Find your dream Winery/Vineyard/Brewery wedding venues in Florida with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "Starting at $28,557",
+        "Starting at $9,128",
+        "$9,954",
+        "$3,933",
+        "Starting at $3,135",
+        "Starting at $16,252"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Miami/WineryVineyardBrewery_Wedding_Venues_in_Flori",
+      "scraped_at": "2026-02-22T11:58:12.102238",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Miami, FL - 269 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/miami-fl/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Miami, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Miami, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$4,950",
+        "$800",
+        "$649 / Wedding",
+        "$1,250",
+        "$26,925 / Wedding",
+        "$11,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        40,
+        250,
+        500
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Miami/Wedding_Venues_in_Miami_FL_-_269_Venues__Pric",
+      "scraped_at": "2026-02-22T11:58:18.632346",
+      "status": "ok"
+    }
+  ]
+}

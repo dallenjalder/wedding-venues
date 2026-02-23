@@ -1,0 +1,30 @@
+{
+  "name": "Wedding Venues in Napa, CA - 141 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/napa-ca/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Napa, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Napa, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$1,500",
+    "$15,000 / Wedding",
+    "$4,000 / Wedding",
+    "$6,750",
+    "$5,500",
+    "$2,250"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    45,
+    130,
+    150,
+    400
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Napa_Valley/Wedding_Venues_in_Napa_CA_-_141_Venues__Prici",
+  "scraped_at": "2026-02-22T01:20:30.720764",
+  "status": "ok"
+}

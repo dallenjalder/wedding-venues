@@ -1,0 +1,38 @@
+{
+  "name": "Wedding Pricing — Charleston Wedding & Events Venue",
+  "url": "https://www.lovegroveestates.com/pricing",
+  "domain": "www.lovegroveestates.com",
+  "snippet": "Explore Lovegrove Estate&#x27;s comprehensive pricing options for your dream Charleston wedding venue. From intimate ceremonies to grand receptions, our transparent pricing ensures no detail is overlooked. Discover the perfect package tailored to your needs and budget, and embark on a journey to create unforgettable memories at Lovegrove Estate.",
+  "description": "Explore Lovegrove Estate's comprehensive pricing options for your dream \r\nCharleston wedding venue. From intimate ceremonies to grand receptions, our \r\ntransparent pricing ensures no detail is overlooked. Discover the perfect \r\npackage tailored to your needs and budget, and embark on a journey to \r\ncreate unforgettable memories at Lovegrove Estate. Start planning your \r\nCharleston wedding today.",
+  "prices": [
+    "$5800",
+    "$4000",
+    "$3500",
+    "$6 per chair",
+    "$1000",
+    "$12,500"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    25,
+    45,
+    140
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/Wedding_Pricing__Charleston_Wedding__Events_V",
+  "scraped_at": "2026-02-22T01:21:15.089827",
+  "status": "ok"
+}

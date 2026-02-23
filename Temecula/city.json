@@ -1,0 +1,101 @@
+{
+  "city_info": {
+    "city": "Temecula",
+    "country": "California, USA",
+    "region": "United States",
+    "emoji": "🍾",
+    "vibe": "Southern California Wine Country, Hot Air Balloons, Vineyard Estates",
+    "budget_note": "Much more affordable than Napa with similar vineyard beauty"
+  },
+  "venues": [
+    {
+      "name": "Villa de Amore | Venue - Temecula, CA | Wedding Spot",
+      "url": "https://www.wedding-spot.com/venue/742/villa-de-amore/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Contact <strong>Villa de Amore</strong> in Temecula, with weddings starting at $16,995 for 50 guests. Customize your own price, browse photos, amenities and special offers.",
+      "description": "Contact Villa de Amore in Temecula, with weddings starting at $16,995 for 50 guests. Customize your own price, browse photos, amenities and special offers.",
+      "prices": [
+        "$13,995",
+        "$16,995",
+        "STARTING AT $16,995",
+        "from $13,995",
+        "$120 per person",
+        "$4,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        225
+      ],
+      "email": "",
+      "phone": "951-970-5831",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Temecula/Villa_de_Amore__Venue_-_Temecula_CA__Wedding_",
+      "scraped_at": "2026-02-22T11:48:30.441895",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Temecula, CA - 239 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/temecula-ca/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "With two elegant ceremony sites steps away from the vines, award-winning hotel accommodations and gourmet on-site catering, Ponte provides the perfect backdrop to your ... Chapin Family Vineyards offers a beautiful setting for your wedding or special event! Encompassing 10 acres of vineyards and facilities, we offer a wedding venue that is quiet, elegant, and private with wonderful sunset views. Our new Perg ... Panorama Paradiso Villa by Casa De Luz An Intimate Mediterranean Wedding &amp; Retreat Estate in Temecula Weekend Retreat ·",
+      "description": "Find and contact local Wedding Venues in Temecula, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$1,500",
+        "$4,400 / Wedding",
+        "$10,250",
+        "$3,500",
+        "$1,804 / Wedding",
+        "$32,200 / Wedding"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        200,
+        300
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Temecula/Wedding_Venues_in_Temecula_CA_-_239_Venues__P",
+      "scraped_at": "2026-02-22T11:48:33.519762",
+      "status": "ok"
+    },
+    {
+      "name": "Akash Winery - Temecula - Wedding & Event Venue Rental - Temecula, Los Angeles, CA - Tagvenue.com",
+      "url": "https://www.tagvenue.com/us/venues/los-angeles/25951/akash-winery-temecula",
+      "domain": "www.tagvenue.com",
+      "snippet": "See spaces for hire at <strong>Akash Winery</strong> - Temecula, enquire and book directly. Compare prices and read reviews from customers who booked <strong>Akash Winery</strong> - Temecula for their private and corporate events.",
+      "description": "See spaces for hire at Akash Winery - Temecula, enquire and book directly. Compare prices and read reviews from customers who booked Akash Winery - Temecula for their private and corporate events.",
+      "prices": [
+        "from $350",
+        "from $300",
+        "from $2500",
+        "$120",
+        "from $125",
+        "$38 per person"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        200
+      ],
+      "email": "",
+      "phone": "+1 951-888-1393",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Temecula/Akash_Winery_-_Temecula_-_Wedding__Event_Venu",
+      "scraped_at": "2026-02-22T11:48:40.876625",
+      "status": "ok"
+    }
+  ]
+}

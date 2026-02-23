@@ -1,0 +1,27 @@
+{
+  "name": "Wedding Venues in Phoenix/Scottsdale, AZ - 143 Venues | Wedding Spot",
+  "url": "https://www.wedding-spot.com/wedding-venues/arizona/phoenix-scottsdale/",
+  "domain": "www.wedding-spot.com",
+  "snippet": "Overlooking Camelback Mountain in the heart of Scottsdale, Embassy Suites by Hilton Scottsdale Resort is just minutes from championship golf courses, spa facilities, shopping, dining, art galleries, M ... Venue pricing includes lodging for up to 78 people!",
+  "description": "Find your dream wedding venues in Phoenix/Scottsdale with Wedding Spot, the only site offering instant price estimates.",
+  "prices": [
+    "$19,189",
+    "Starting at $7,865",
+    "Starting at $19,189",
+    "$5,423",
+    "Starting at $6,018",
+    "Starting at $16,504"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    78
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Scottsdale/Wedding_Venues_in_PhoenixScottsdale_AZ_-_143_",
+  "scraped_at": "2026-02-21T23:31:00.972137",
+  "status": "ok"
+}

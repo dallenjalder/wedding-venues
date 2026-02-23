@@ -1,0 +1,96 @@
+{
+  "city_info": {
+    "city": "Algarve",
+    "country": "Portugal",
+    "region": "Europe",
+    "emoji": "🌞",
+    "vibe": "Golden Sea Cliffs, Secret Cove Beaches, 300 Days of Sunshine",
+    "budget_note": "Very affordable — stunning venues at a fraction of Italian prices"
+  },
+  "venues": [
+    {
+      "name": "Solar do Paco Refurbished Castle in Algarve wedding from £15,800 — WedAwai Destination wedding venues",
+      "url": "https://www.wedawai.com/all-areas/portugal-courtyard-wedding-venue",
+      "domain": "www.wedawai.com",
+      "snippet": "There are various locations within the venue so you are spoilt for choice. <strong>Solar do Paço</strong> is a beautifully restored 14th-century manor house located in the charming village of Algoz, just 10 minutes from the Algarve’s stunning coastline.",
+      "description": "Included: Venue Hire | Catering | Wedding Planner",
+      "prices": [
+        "from £13,899",
+        "£7,995/15",
+        "from £15,800",
+        "£3,230",
+        "£1,999",
+        "from £14,999"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        500
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Algarve/Solar_do_Paco_Refurbished_Castle_in_Algarve_w",
+      "scraped_at": "2026-02-22T11:23:29.289399",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venue Hire Algarve for groups, teams & Parties.",
+      "url": "https://portugalrocks.com/groups/activity/wedding-venue-hire-algarve",
+      "domain": "portugalrocks.com",
+      "snippet": "Discounted wedding venue hire, from bars to castles take your pick from our huge range of bespoke wedding venues across Algarve, Portugal. - For groups, teams &amp; Parties.",
+      "description": "Discounted wedding venue hire, from bars to castles take your pick from our huge range of bespoke wedding venues across Algarve, Portugal. - For groups, teams & Parties.",
+      "prices": [
+        "FROM €100",
+        "€100"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "+351) 927441886",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Algarve/Wedding_Venue_Hire_Algarve_for_groups_teams__",
+      "scraped_at": "2026-02-22T11:23:49.891881",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Packages in the Algarve - Dream Day",
+      "url": "https://dreamdayweddingplanners.com/algarve-packages/",
+      "domain": "dreamdayweddingplanners.com",
+      "snippet": "Valid only in the Algarve · [email protected] +351 289 150 145 · Monday to Friday 9:30am to 5:30pm (national landline call) Every couple is unique, and so are our services! Contact us to discuss how we can bring your vision to life and get a tailored quote based on your needs. Beach Wedding · 60 guests | 13.550€ · Exclusive venue rental for your wedding ·",
+      "description": "Valid only in the Algarve · [email protected] +351 289 150 145 · Monday to Friday 9:30am to 5:30pm (national landline call) Every couple is unique, and so are our services! Contact us to discuss how we can bring your vision to life and get a tailored quote based on your needs. Beach Wedding · 60 guests | 13.550€ · Exclusive venue rental for your wedding ·",
+      "prices": [
+        "$8/lRd"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Algarve/Wedding_Packages_in_the_Algarve_-_Dream_Day",
+      "scraped_at": "2026-02-22T11:24:04.650391",
+      "status": "ok"
+    }
+  ]
+}

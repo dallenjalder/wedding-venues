@@ -1,0 +1,136 @@
+{
+  "city_info": {
+    "city": "Oaxaca",
+    "country": "Mexico",
+    "region": "Mexico & Latin America",
+    "emoji": "🌺",
+    "vibe": "Haciendas, Mezcal Country, Indigenous Art & Architecture",
+    "budget_note": "Very affordable and deeply unique — an underrated gem"
+  },
+  "venues": [
+    {
+      "name": "Casa Oaxaca — CelebrateMexico",
+      "url": "https://www.celebratemexico.com/casa-oaxaca",
+      "domain": "www.celebratemexico.com",
+      "snippet": "From ocean view terraces and rainfall ... tropical modern estate. Wedding packages include a combination of 5 spacious suites accommodating 12 overnight guests with complimentary daily chef, bartender, housekeeping, local concierge, and in-room WiFi. The villa is located a short ...",
+      "description": "Day or night, outdoors or indoors, Casa Oaxaca boasts modern spaces with natural elements that maximize the ocean, beach and mountain views along Oaxaca’s pacific coast. The estate includes a Pool Deck or Sunset Terrace for welcome cocktails, a Beachfront Lawn for ceremonies, and a beach, lawn, or covered alcove for receptions. Each space unites to offer a unique experience for up to 100 guests.",
+      "prices": [
+        "$11,995",
+        "$13,495",
+        "$110",
+        "$17,995",
+        "$15,995",
+        "From $110"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        12,
+        100
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Oaxaca/Casa_Oaxaca__CelebrateMexico",
+      "scraped_at": "2026-02-22T11:34:34.383111",
+      "status": "ok"
+    },
+    {
+      "name": "Choosing The Best Wedding Venues in Oaxaca: Guide 2025",
+      "url": "https://oaxaca.adrianbonetphotography.net/choosing-best-wedding-venues-oaxaca/",
+      "domain": "oaxaca.adrianbonetphotography.net",
+      "snippet": "Explore top wedding venues in Oaxaca—luxury resorts, beachfront clubs, and rooftop lounges. Get insider tips on budgeting and logistics.",
+      "description": "Explore top wedding venues in Oaxaca—luxury resorts, beachfront clubs, and rooftop lounges. Get insider tips on budgeting and logistics.",
+      "prices": [
+        "$1,500",
+        "$200",
+        "$50-$150",
+        "$2,000-$6,000",
+        "$3,000",
+        "$250"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        150
+      ],
+      "email": "",
+      "phone": "",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Oaxaca/Choosing_The_Best_Wedding_Venues_in_Oaxaca_Gu",
+      "scraped_at": "2026-02-22T11:34:53.898802",
+      "status": "ok"
+    },
+    {
+      "name": "The 11 Best Oaxaca Wedding Venues and 2026 Cost",
+      "url": "https://thedrunkweddingphotographer.com/summerimperfect/oaxaca-wedding-venues",
+      "domain": "thedrunkweddingphotographer.com",
+      "snippet": "A curated list of eleven destination wedding venues in Oaxaca, Mexico and minimum cost. (Prices are in USD)",
+      "description": "A curated list of eleven destination wedding venues in Oaxaca, Mexico and \r\nminimum cost. (Prices are in USD)",
+      "prices": [
+        "Cost: $7,000",
+        "$6,000",
+        "$5,000",
+        "Cost: $5,000",
+        "$8,000",
+        "Cost: $6,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "+52 (951) 516 5325",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Oaxaca/The_11_Best_Oaxaca_Wedding_Venues_and_2026_Co",
+      "scraped_at": "2026-02-22T11:35:02.050511",
+      "status": "ok"
+    },
+    {
+      "name": "Oaxaca Elopement and Wedding Guide: Locations, Tips, and Must-Know Details | JB Manzo",
+      "url": "https://www.jbmanzo.com/blog/oaxaca-elopement-and-wedding-guide",
+      "domain": "www.jbmanzo.com",
+      "snippet": "Start by deciding what type of wedding you envision. Oaxaca offers everything from historic churches to rustic haciendas and modern art spaces. Once you&#x27;ve got your dream venue in mind, book it as early as possible to secure your date.",
+      "description": "Explore our ultimate guide to elope or getting married in Oaxaca. This \r\nOaxaca Elopement and Wedding Guide offers top locations, essential tips, \r\nfor planning your dream wedding in this stunning Mexican destination. \r\nDiscover breathtaking venues, local traditions, and insider advice for \r\nunforgettable memories. Perfect for couples seeking a unique and beautiful \r\nwedding experience in Oaxaca, Mexico.",
+      "prices": [
+        "$55,000",
+        "$20,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        15
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Oaxaca/Oaxaca_Elopement_and_Wedding_Guide_Locations_",
+      "scraped_at": "2026-02-22T11:35:10.330460",
+      "status": "ok"
+    }
+  ]
+}

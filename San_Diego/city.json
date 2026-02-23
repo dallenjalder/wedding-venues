@@ -1,0 +1,155 @@
+{
+  "city_info": {
+    "city": "San Diego",
+    "country": "California, USA",
+    "region": "United States",
+    "emoji": "🌞",
+    "vibe": "Oceanfront Bluffs, Spanish Colonial, Botanical Gardens, Perfect Weather",
+    "budget_note": "More affordable than LA or SF — stunning venues at reasonable prices"
+  },
+  "venues": [
+    {
+      "name": "15 San Diego Private Estate & Mansion Wedding Venues · San Diego Corporate DJ Track Star Staci",
+      "url": "https://www.sandiegodjstaci.com/san-diego-private-estate-mansion-wedding-venues/",
+      "domain": "www.sandiegodjstaci.com",
+      "snippet": "Mount Woodson Castle, the more affordable castle on our list, has the coolest DJ booth around! OK, so that may not be a selling point for you, but it makes spin tunes a real blast here.",
+      "description": "Researching San Diego private estate and mansion wedding venues? Well, you've hit pay dirt then! Check out this curated list of 15 venues & get inspired.",
+      "prices": [
+        "$17,775",
+        "$12,000",
+        "$3,200",
+        "$5,000",
+        "$4,000",
+        "$3,400"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/San_Diego/15_San_Diego_Private_Estate__Mansion_Wedding_",
+      "scraped_at": "2026-02-22T11:55:46.169366",
+      "status": "ok"
+    },
+    {
+      "name": "The 16 Best Wedding Packages to Book in San Diego, CA | Tagvenue USA",
+      "url": "https://www.tagvenue.com/us/hire/wedding-packages/san-diego",
+      "domain": "www.tagvenue.com",
+      "snippet": "Book your unforgettable package on our platform today and prepare for a wedding day that will leave you and your guests spellbound! ... Located in East County, San Diego, this versatile venue offers a bright, open space that can suit everything from birthday parties and baby showers to weddings and workshops.",
+      "description": "Discover our curated selection of venues with stress-free packages that will make your special day truly unforgettable.",
+      "prices": [
+        "$3000",
+        "from $2500",
+        "from $390",
+        "$200",
+        "$188",
+        "from $200"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10
+      ],
+      "email": "",
+      "phone": "1 2 3 4 98",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/San_Diego/The_16_Best_Wedding_Packages_to_Book_in_San_D",
+      "scraped_at": "2026-02-22T11:56:02.923696",
+      "status": "ok"
+    },
+    {
+      "name": "Winery/Vineyard/Brewery Wedding Venues in San Diego, CA - 5 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/winery-vineyard-brewery-weddings/southern-california/san-diego/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Winery/Vineyard/Brewery wedding venues in San Diego with Wedding Spot, the only site offering instant price estimates.",
+      "description": "Find your dream Winery/Vineyard/Brewery wedding venues in San Diego with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "Starting at $12,701",
+        "Starting at $11,550",
+        "Starting at $5,214",
+        "$3,940",
+        "Starting at $8,195",
+        "Starting at $9,672"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        70,
+        150
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/San_Diego/WineryVineyardBrewery_Wedding_Venues_in_San_D",
+      "scraped_at": "2026-02-22T11:56:12.983972",
+      "status": "ok"
+    },
+    {
+      "name": "23 Stunning Wedding Venues in San Diego: 2025 Prices & Photos - Joy",
+      "url": "https://withjoy.com/blog/23-stunning-wedding-venues-in-san-diego-2025-prices-photos/",
+      "domain": "withjoy.com",
+      "snippet": "Guests find the resort easily, just 6 miles from San Diego International Airport. Classic coastal elegance defines this property through its beachfront and garden settings. The Beach lets couples exchange vows on white sand as Mission Bay’s sparkling waters create the perfect backdrop. The International Ballroom brings old-world charm with Italian glass chandeliers and tropical carpeting. Solrisa offers a relaxed California lounge atmosphere where guests enjoy panoramic boardwalk views.",
+      "description": "Wedding venues san diego create a breathtaking backdrop for your special day. The city boasts 68 miles of pristine beaches and perfect weather year-round",
+      "prices": [
+        "$1,500",
+        "$3,500",
+        "$3,500-$10,000",
+        "$995-$4,795",
+        "$260 per person",
+        "$3,200 per event",
+        "$107,",
+        "from $49",
+        "$15,000",
+        "from $66",
+        "$435-$450"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        25,
+        100,
+        200,
+        220,
+        230,
+        250,
+        280,
+        300,
+        350,
+        400,
+        500,
+        550,
+        750,
+        900
+      ],
+      "email": "support@withjoy.com",
+      "phone": "2024-2025",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/San_Diego/23_Stunning_Wedding_Venues_in_San_Diego_2025_",
+      "scraped_at": "2026-02-22T11:56:20.632314",
+      "status": "ok"
+    }
+  ]
+}

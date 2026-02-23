@@ -1,0 +1,106 @@
+{
+  "city_info": {
+    "city": "Portland",
+    "country": "Oregon, USA",
+    "region": "United States",
+    "emoji": "🌲",
+    "vibe": "Industrial Chic, Forest Retreats, Farm-to-Table, Pacific Northwest Cool",
+    "budget_note": "Very affordable — creative venues with incredible food and scenery"
+  },
+  "venues": [
+    {
+      "name": "Penn Castle Estate, Portland, Dorset",
+      "url": "https://www.groupaccommodation.com/properties/penn-castle-estate-portland-dorset",
+      "domain": "www.groupaccommodation.com",
+      "snippet": "<strong>Penn Castle Estate</strong> sleeps 20 with an indoor pool and a stunning coastal location for family holidays. Book now for celebration weekends and weddings",
+      "description": "<strong>Penn Castle Estate</strong> sleeps 20 with an indoor pool and a stunning coastal location for family holidays. Book now for celebration weekends and weddings",
+      "prices": [
+        "$6/ïo"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Portland/Penn_Castle_Estate_Portland_Dorset",
+      "scraped_at": "2026-02-22T12:03:35.611644",
+      "status": "ok"
+    },
+    {
+      "name": "European Style Wedding Venues in Oregon — Sarah Olivia Photo",
+      "url": "https://saraholiviaphoto.com/blog/european-style-wedding-venues-in-oregon",
+      "domain": "saraholiviaphoto.com",
+      "snippet": "... <strong>Villa Catalana</strong> is like walking through a portal and arriving into a fairyland. Everything from the arches in the architect to the castle-like feel of the main building…it’s just magical!",
+      "description": "From stunning renaissance architecture to Tuscan inspired villas, here are \r\nthe closest European style weddings venues right in Oregon.",
+      "prices": [
+        "$55 per day"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        24
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Portland/European_Style_Wedding_Venues_in_Oregon__Sara",
+      "scraped_at": "2026-02-22T12:03:37.488324",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Reservations | Portland.gov",
+      "url": "https://www.portland.gov/parks/wedding",
+      "domain": "www.portland.gov",
+      "snippet": "Download Word file2026 Wedding Venue Unavailable Dates 26.37 KB",
+      "description": "Learn about our sanctuary city status, efforts to block federal overreach:Portland.gov/Federal",
+      "prices": [
+        "$110"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "CSCPermits@portlandoregon.gov",
+      "phone": "503-823-2525.",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Portland/Wedding_Reservations__Portlandgov",
+      "scraped_at": "2026-02-22T12:03:51.027211",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Portland, OR - 186 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/portland-or/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Our 1700 square foot venue features a full kitchen, stocked bar, and stage with AV setup for live music and DJs. With the capacity to accommoda ... Welcome to <strong>Blissfully Wed Chapel</strong>, a charming small wedding space, where your venue and officiant ...",
+      "description": "Find and contact local Wedding Venues in Portland, OR with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$7,000 / Wedding",
+        "$1,500",
+        "$1,200 / Wedding",
+        "$4,950 / Wedding",
+        "$200",
+        "$3,500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        100
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Portland/Wedding_Venues_in_Portland_OR_-_186_Venues__P",
+      "scraped_at": "2026-02-22T12:03:54.713203",
+      "status": "ok"
+    }
+  ]
+}

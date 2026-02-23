@@ -1,0 +1,33 @@
+{
+  "name": "Weddings in Metro Parks | Nashville.gov",
+  "url": "https://www.nashville.gov/departments/parks/permits-rentals-and-reservations/weddings",
+  "domain": "www.nashville.gov",
+  "snippet": "To book a wedding at the <strong>Two Rivers Mansion</strong> email [email protected] or call 629-254-7405 for reservation assistance.",
+  "description": "Note: Reservations are not being taken for Centennial Art Center Courtyard and Herb Garden at this time. Helpful information for planning a wedding in...",
+  "prices": [
+    "$300 per day",
+    "$250 per day",
+    "$180 per hour",
+    "$250",
+    "$900 per day",
+    "$750 per day"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    30
+  ],
+  "email": "",
+  "phone": "615-862-8400.",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Nashville/Weddings_in_Metro_Parks__Nashvillegov",
+  "scraped_at": "2026-02-22T11:49:27.896062",
+  "status": "ok"
+}

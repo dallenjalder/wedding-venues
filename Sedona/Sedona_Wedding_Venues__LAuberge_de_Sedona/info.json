@@ -1,0 +1,34 @@
+{
+  "name": "Sedona Wedding Venues | L'Auberge de Sedona",
+  "url": "https://www.lauberge.com/gather/sedona-weddings/",
+  "domain": "www.lauberge.com",
+  "snippet": "Plan your dream wedding at <strong>L&#x27;Auberge de Sedona</strong>. Discover stunning venues, full-service event planning, catering, and more for your special day.",
+  "description": "Plan your dream wedding at L'Auberge de Sedona. Discover stunning venues, full-service event planning, catering, and more for your special day.",
+  "prices": [
+    "$300",
+    "$585",
+    "$410",
+    "$783",
+    "$1,200",
+    "$480"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "86336 855-905-5745",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Sedona/Sedona_Wedding_Venues__LAuberge_de_Sedona",
+  "scraped_at": "2026-02-22T11:46:49.282872",
+  "status": "ok"
+}

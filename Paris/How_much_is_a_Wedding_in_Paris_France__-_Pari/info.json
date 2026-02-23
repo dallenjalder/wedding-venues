@@ -1,0 +1,36 @@
+{
+  "name": "How much is a Wedding in Paris, France ? - Paris Celebrant",
+  "url": "https://pariscelebrant.com/how-much-is-a-wedding-in-paris-france/",
+  "domain": "pariscelebrant.com",
+  "snippet": "Venue: <strong>€2,000</strong> (private terrace or garden).",
+  "description": "See the actual cost of a wedding in Paris, France - many details about packages, venues, and prices in the city of love",
+  "prices": [
+    "€500–€1,000",
+    "€500–€2,000",
+    "€10,000–€30,000",
+    "€2,500–€8,000",
+    "€2,500–€10,000",
+    "€300–€800"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    20
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Paris/How_much_is_a_Wedding_in_Paris_France__-_Pari",
+  "scraped_at": "2026-02-22T11:32:03.506622",
+  "status": "ok"
+}

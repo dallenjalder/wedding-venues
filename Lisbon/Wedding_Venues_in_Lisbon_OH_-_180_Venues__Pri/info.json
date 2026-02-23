@@ -1,0 +1,32 @@
+{
+  "name": "Wedding Venues in Lisbon, OH - 180 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/lisbon-oh/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Lisbon, OH with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Lisbon, OH with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$1,500",
+    "$15,000 / Wedding",
+    "$4,000 / Wedding",
+    "$750",
+    "$600 / Wedding",
+    "$1,550"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    50,
+    96,
+    100,
+    200,
+    250,
+    450
+  ],
+  "email": "",
+  "phone": "2012-2013",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Lisbon/Wedding_Venues_in_Lisbon_OH_-_180_Venues__Pri",
+  "scraped_at": "2026-02-22T01:14:50.114337",
+  "status": "ok"
+}

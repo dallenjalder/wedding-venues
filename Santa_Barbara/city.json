@@ -1,0 +1,83 @@
+{
+  "city_info": {
+    "city": "Santa Barbara",
+    "country": "California, USA",
+    "region": "United States",
+    "emoji": "🌊",
+    "vibe": "Spanish Colonial Architecture, Pacific Coastline, Wine Country",
+    "budget_note": "Mid-range — a classic Californian wedding destination"
+  },
+  "venues": [
+    {
+      "name": "The Best Santa Barbara Wedding Venues & Santa Barbara Wedding Reception Venue",
+      "url": "https://caratsandcake.com/wedding-venues/california/santa-barbara",
+      "domain": "caratsandcake.com",
+      "snippet": "Are you ready to tie the knot at your Santa Barbara wedding venue of your dreams? Check out photos of the venue all dressed up for past Santa Barbara weddings in our gallery, and book it! ... Exclusive Offer!",
+      "description": "The best Santa Barbara wedding venues are right here. See real weddings at local venues, and connect with them through Carats & Cake.",
+      "prices": [
+        "$34,400",
+        "$20,300",
+        "$29,029",
+        "$575"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Santa_Barbara/The_Best_Santa_Barbara_Wedding_Venues__Santa_",
+      "scraped_at": "2026-02-22T11:47:58.277669",
+      "status": "ok"
+    },
+    {
+      "name": "Brass Bear Brewing & Bistro UPTOWN - Wedding & Event Venue Rental - North State - Upper State, Santa Barbara, CA - Tagvenue.com",
+      "url": "https://www.tagvenue.com/us/venues/santa-barbara/49598/brass-bear-brewing-bistro-uptown",
+      "domain": "www.tagvenue.com",
+      "snippet": "See spaces for hire at <strong>Brass Bear Brewing &amp; Bistro UPTOWN</strong>, enquire and book directly. Compare prices and read reviews from customers who booked <strong>Brass Bear Brewing &amp; Bistro UPTOWN</strong> for their private and corporate events.",
+      "description": "See spaces for hire at Brass Bear Brewing & Bistro UPTOWN, enquire and book directly. Compare prices and read reviews from customers who booked Brass Bear Brewing & Bistro UPTOWN for their private and corporate events.",
+      "prices": [
+        "from $300",
+        "$3000",
+        "$3000–$14000",
+        "$200",
+        "from $200",
+        "from $170"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        36,
+        72,
+        150,
+        500
+      ],
+      "email": "",
+      "phone": "+1 805-869-4014",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Santa_Barbara/Brass_Bear_Brewing__Bistro_UPTOWN_-_Wedding__",
+      "scraped_at": "2026-02-22T11:48:05.934886",
+      "status": "ok"
+    }
+  ]
+}

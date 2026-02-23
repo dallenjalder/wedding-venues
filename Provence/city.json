@@ -1,0 +1,108 @@
+{
+  "city_info": {
+    "city": "Provence",
+    "country": "France",
+    "region": "Europe",
+    "emoji": "💜",
+    "vibe": "Lavender Fields, Chateau Estates, Sunflower Meadows, Rosé Wine Country",
+    "budget_note": "Mid to high-end — chateaux vary widely in price, many hidden gems"
+  },
+  "venues": [
+    {
+      "name": "Chateau Eza | Èze, Provence-Alpes-Côte d'Azur, France | Venue Report",
+      "url": "https://www.venuereport.com/venue/chateau-eza/",
+      "domain": "www.venuereport.com",
+      "snippet": "<strong>Chateau Eza</strong> is a Wedding Venue in Èze, Provence-Alpes-Côte d&#x27;Azur, France. See photos and contact <strong>Chateau Eza</strong> for a tour.",
+      "description": "Chateau Eza is a Wedding Venue in Èze, Provence-Alpes-Côte d'Azur, France. See photos and contact Chateau Eza for a tour.",
+      "prices": [
+        "from $90",
+        "$275"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        20
+      ],
+      "email": "",
+      "phone": "2006-2014",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Provence/Chateau_Eza__Èze_Provence-Alpes-Côte_dAzur_Fr",
+      "scraped_at": "2026-02-22T11:30:15.281226",
+      "status": "ok"
+    },
+    {
+      "name": "The Real Cost of Your Dream French Wedding in 2025 [Price Breakdown] - Joy",
+      "url": "https://withjoy.com/blog/french-wedding-cost-in-2025/",
+      "domain": "withjoy.com",
+      "snippet": "Mediterranean coast weddings usually cost <strong>between €80,000 and €100,000+. The region’s glamorous venues and perfect climate drive these premium prices. Elite budgets of €300,000-€500,000</strong> in Provence can cover 80-150 guests with full ...",
+      "description": "Planning a wedding cost in France for 2025? You should prepare for a big investment. The average couple spends €19,921 on their special day. More than 40%",
+      "prices": [
+        "€23,922",
+        "€7,250",
+        "€35,000",
+        "€100,000",
+        "€8,655",
+        "$85,000",
+        "$25,000",
+        "$10,000",
+        "$175 per person",
+        "$350 per person"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "support@withjoy.com",
+      "phone": "(2025) 15",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Provence/The_Real_Cost_of_Your_Dream_French_Wedding_in",
+      "scraped_at": "2026-02-22T11:30:45.686287",
+      "status": "ok"
+    },
+    {
+      "name": "Best Wedding Venues Provence, France | Wedding in Provence",
+      "url": "https://daniellopezperez.com/wedding-venues-provence/",
+      "domain": "daniellopezperez.com",
+      "snippet": "I have shortlisted them keeping in mind the requirements of couples who seek different things in a venue such as good location, accessibility, provision of food, drinks, decorations, comfort, and accommodation for guests. ... Provence rests in the southeastern part of France, and a wedding in south of France is a dream for many. The region was ruled by the Roman Empire and was the first Roman province. It was known as ‘Provincia Romana’ back in the day, and the name has now evolved into Provence. Famous for its landscapes, resort towns, pleasant climate, and cultural festivities, Provence is quite a heaven on Earth for lovers ready to tie their know.",
+      "description": "If you are planning a destination wedding and searching for stunning venues, Provence is the place to be. There are many wedding venues Provence offers to choose from that can help you have your dream wedding. Plus, the place’s culture, tradition, and food make it all the more attractive for a destination wedding.",
+      "prices": [
+        "€27,000",
+        "€30,000",
+        "from €21,000",
+        "€35,000",
+        "€45,000",
+        "€23,100"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Provence/Best_Wedding_Venues_Provence_France__Wedding_",
+      "scraped_at": "2026-02-22T11:31:06.913353",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Wedding Venues in Hudson, NY - 180 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/hudson-ny/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Hudson, NY with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Hudson, NY with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$5,625",
+    "$15,000 / Wedding",
+    "$4,000 / Wedding",
+    "$2,250",
+    "$3,250",
+    "$11,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    50,
+    225,
+    300,
+    500
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Hudson_Valley/Wedding_Venues_in_Hudson_NY_-_180_Venues__Pri",
+  "scraped_at": "2026-02-22T01:22:10.075359",
+  "status": "ok"
+}

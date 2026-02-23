@@ -1,0 +1,117 @@
+{
+  "city_info": {
+    "city": "Malibu",
+    "country": "California, USA",
+    "region": "United States",
+    "emoji": "🌊",
+    "vibe": "Pacific Cliffside, Celebrity Estates, Ocean Ceremony, Golden Hour",
+    "budget_note": "High-end — oceanfront estates are premium but breathtaking"
+  },
+  "venues": [
+    {
+      "name": "Malibu Rocky Oaks Estate Vineyards | Malibu, California, United States | Venue Report",
+      "url": "https://www.venuereport.com/venue/malibu-rocky-oaks-estate-vineyards/",
+      "domain": "www.venuereport.com",
+      "snippet": "Wedding Reception · Birthday Venues · Corporate Venues · Baby Shower Venues · Barns · Hotels / Resorts · Restaurants · Camping / Glamping · Boutique Hotel · Castle / Château / Manor · Estate / Mansion / Villa · Historic Building · Penthouse / Rooftop · Winery / Vineyard · Loft / Warehouse Building · read more · Malibu Rocky Oaks Estate Vineyards ·",
+      "description": "Malibu Rocky Oaks Estate Vineyards is a Wedding Venue in Malibu, California, United States. See photos and contact Malibu Rocky Oaks Estate Vineyards for a tour.",
+      "prices": [
+        "$200",
+        "$4000",
+        "from $700",
+        "$500",
+        "$1,000",
+        "$325"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": ". 2011 340",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Malibu/Malibu_Rocky_Oaks_Estate_Vineyards__Malibu_Ca",
+      "scraped_at": "2026-02-22T12:00:19.372496",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Malibu, CA - 180 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/malibu-ca/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Malibu, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Malibu, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$7,000 / Wedding",
+        "$47,000 / Wedding",
+        "$10,704",
+        "$3,748",
+        "$14,000",
+        "$4,500 / Wedding",
+        "$500",
+        "$1,500 / Wedding",
+        "$500 - $1,500 per event",
+        "$750 - $1,500 per event"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        150,
+        160,
+        180,
+        350
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Malibu/Wedding_Venues_in_Malibu_CA_-_180_Venues__Pri",
+      "scraped_at": "2026-02-22T12:00:41.350087",
+      "status": "ok"
+    },
+    {
+      "name": "The 16 Best Affordable Wedding Venues for Rent in Malibu, Los Angeles, CA | Tagvenue USA",
+      "url": "https://www.tagvenue.com/us/hire/affordable-wedding-venues/los-angeles/malibu",
+      "domain": "www.tagvenue.com",
+      "snippet": "Your big day deserves Malibu’s magic, which is why we have everything from beachside mansions near Zuma Beach to romantic cafes in Point Dume for your celebrations! Plan anything from a breezy outdoor ceremony to a micro wedding in this district that sets the stage for breathtaking photos and fond memories. Let’s make your wedding as special as your love story! Browse and book the best affordable wedding venues in Malibu right here, right now.",
+      "description": "Explore affordable wedding venues in Malibu for beachside ceremonies and romantic celebrations. Plan your perfect day with Tagvenue.",
+      "prices": [
+        "from $450",
+        "From $3323",
+        "$3323",
+        "from $6000",
+        "From $350",
+        "from $600"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        60,
+        75
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Malibu/The_16_Best_Affordable_Wedding_Venues_for_Ren",
+      "scraped_at": "2026-02-22T12:00:46.443711",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Scottsdale Wedding Venues | Caesars Republic Scottsdale",
+  "url": "https://www.caesarsrepublicscottsdale.com/scottsdale-wedding-venues",
+  "domain": "www.caesarsrepublicscottsdale.com",
+  "snippet": "Say &quot;I do&quot; at Caesars Republic Scottsdale, a Hilton Hotel. Our Scottsdale wedding venues offer elegance and charm—book your venue today!",
+  "description": "Plan your Scottsdale wedding at Caesars Republic with stunning Camelback Mountain views, 20,000 sq ft of event space, and expert planning services",
+  "prices": [
+    "$20,000",
+    "$6,000",
+    "Starting at $6,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Scottsdale/Scottsdale_Wedding_Venues__Caesars_Republic_S",
+  "scraped_at": "2026-02-22T01:26:48.368102",
+  "status": "ok"
+}

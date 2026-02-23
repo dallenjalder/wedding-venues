@@ -1,0 +1,27 @@
+{
+  "name": "Wedding Venues in Charleston, SC - 51 Venues | Wedding Spot",
+  "url": "https://www.wedding-spot.com/wedding-venues/south-carolina/charleston/",
+  "domain": "www.wedding-spot.com",
+  "snippet": "Find your dream wedding venues in Charleston with Wedding Spot, the only site offering instant price estimates.",
+  "description": "Find your dream wedding venues in Charleston with Wedding Spot, the only site offering instant price estimates.",
+  "prices": [
+    "$1,500",
+    "Starting at $8,423",
+    "Starting at $4,310",
+    "$4,360",
+    "Starting at $3,900",
+    "Starting at $6,357"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    200
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/Wedding_Venues_in_Charleston_SC_-_51_Venues__",
+  "scraped_at": "2026-02-21T23:24:21.248097",
+  "status": "ok"
+}

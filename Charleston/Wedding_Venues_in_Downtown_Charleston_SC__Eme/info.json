@@ -1,0 +1,35 @@
+{
+  "name": "Wedding Venues in Downtown Charleston SC | Emeline",
+  "url": "https://hotelemeline.com/weddings",
+  "domain": "hotelemeline.com",
+  "snippet": "Whether you’re celebrating the big day, engagement, anniversary or a milestone birthday, Emeline promises to be the consummate host.",
+  "description": "Whether you’re celebrating the big day, engagement, anniversary or a milestone birthday, Emeline promises to be the consummate host.",
+  "prices": [
+    "$10,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    30,
+    70,
+    100,
+    180,
+    240
+  ],
+  "email": "",
+  "phone": "240 240 240",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/Wedding_Venues_in_Downtown_Charleston_SC__Eme",
+  "scraped_at": "2026-02-22T11:43:49.671457",
+  "status": "ok"
+}

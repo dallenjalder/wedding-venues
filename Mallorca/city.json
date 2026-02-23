@@ -1,0 +1,83 @@
+{
+  "city_info": {
+    "city": "Mallorca",
+    "country": "Spain",
+    "region": "Europe",
+    "emoji": "🌊",
+    "vibe": "Finca Estates, Turquoise Coves, Rustic Stone Farmhouses, Mediterranean Sun",
+    "budget_note": "Great value for Europe — fincas offer incredible bang for buck"
+  },
+  "venues": [
+    {
+      "name": "12 Stunning Mallorca Wedding Venues for Your Dream Day | Insider Villas",
+      "url": "https://insidervillas.com/mallorca-wedding-venues/",
+      "domain": "insidervillas.com",
+      "snippet": "Whether you’re planning an intimate elopement or a grand celebration, here are our top tips (and real wedding insights!) to help you create the perfect wedding in Mallorca. The views are incredible, making your special day even more special. Exceptional venues – From historic castles and rustic fincas to luxury hotels and seaside estates.",
+      "description": "Plan your dream wedding in Mallorca. Explore 12 breathtaking villas, fincas, and castles perfect for outdoor celebrations and unforgettable island moments.",
+      "prices": [
+        "From €30,000",
+        "€12,000 per week",
+        "€100,000",
+        "€6,000–€14,000 per week",
+        "€20,150",
+        "€35,000–€50,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        16,
+        18,
+        20,
+        60,
+        100,
+        150,
+        160,
+        300
+      ],
+      "email": "villas@insidervillas.com",
+      "phone": "+34 605 92 58 87",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mallorca/12_Stunning_Mallorca_Wedding_Venues_for_Your_",
+      "scraped_at": "2026-02-22T11:29:18.709067",
+      "status": "ok"
+    },
+    {
+      "name": "MALLORCA WEDDING PACKAGES",
+      "url": "https://www.love-gracefully.com/wedding-packages/spain/mallorca/",
+      "domain": "www.love-gracefully.com",
+      "snippet": "Our expert wedding coordinators are here to help you choose the best venue. Your wedding location must speak about your love story, but we should also consider other logistical factors, such as crowds or lighting. After ten years of organizing weddings, we have curated the best ceremony spots in Mallorca – many included for free in your package. But we can also offer private and exclusive venues for an extra fee.",
+      "description": "All-inclusive Mallorca wedding packages & elopements. Beaches, turquoise waters & Balearic charm. From €1,557 with photos. Book now.",
+      "prices": [
+        "€895",
+        "€120",
+        "€2,000",
+        "€11,850",
+        "€2,567",
+        "€100"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        15,
+        30
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mallorca/MALLORCA_WEDDING_PACKAGES",
+      "scraped_at": "2026-02-22T11:29:46.926531",
+      "status": "ok"
+    }
+  ]
+}

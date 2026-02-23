@@ -1,0 +1,137 @@
+{
+  "city_info": {
+    "city": "Sedona",
+    "country": "Arizona, USA",
+    "region": "United States",
+    "emoji": "🌵",
+    "vibe": "Red Rock Cathedrals, Desert Sunsets, Spiritual Open-Air Ceremonies",
+    "budget_note": "Dramatic landscapes at reasonable prices — great for intimate weddings"
+  },
+  "venues": [
+    {
+      "name": "Sedona Wedding Venues | L'Auberge de Sedona",
+      "url": "https://www.lauberge.com/gather/sedona-weddings/",
+      "domain": "www.lauberge.com",
+      "snippet": "Plan your dream wedding at <strong>L&#x27;Auberge de Sedona</strong>. Discover stunning venues, full-service event planning, catering, and more for your special day.",
+      "description": "Plan your dream wedding at L'Auberge de Sedona. Discover stunning venues, full-service event planning, catering, and more for your special day.",
+      "prices": [
+        "$300",
+        "$585",
+        "$410",
+        "$783",
+        "$1,200",
+        "$480"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "86336 855-905-5745",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sedona/Sedona_Wedding_Venues__LAuberge_de_Sedona",
+      "scraped_at": "2026-02-22T11:46:49.282872",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Sedona, AZ - 180 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/sedona-az/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Sedona, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Sedona, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$3,155",
+        "$1,500",
+        "$18,145 / Wedding",
+        "$4,950 / Wedding",
+        "$3,500",
+        "$1,100"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        50,
+        84,
+        150,
+        200,
+        450
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sedona/Wedding_Venues_in_Sedona_AZ_-_180_Venues__Pri",
+      "scraped_at": "2026-02-22T11:46:57.011548",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venue | Cozy Cactus Resort | Sedona, AZ",
+      "url": "https://www.cozycactus.com/weddings",
+      "domain": "www.cozycactus.com",
+      "snippet": "Plan your intimate wedding at <strong>Cozy Cactus</strong>. Enjoy exclusive access, stunning views, &amp; full-service planning for up to 30 guests.",
+      "description": "Plan your intimate wedding at Cozy Cactus. Enjoy exclusive access, stunning views, & full-service planning for up to 30 guests.",
+      "prices": [
+        "$21,000-$33,000",
+        "$15,900"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        18,
+        22
+      ],
+      "email": "stay@cozycactus.com",
+      "phone": "928-284-0082",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sedona/Wedding_Venue__Cozy_Cactus_Resort__Sedona_AZ",
+      "scraped_at": "2026-02-22T11:47:03.481919",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Sedona/Flagstaff, AZ - 23 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/arizona/sedona-flagstaff/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "These areas are a great place to start your search for the perfect wedding location in Arizona. The cost of wedding venues in Sedona/Flagstaff can range from <strong>$1,500 to $15,000 or more</strong> depending on location, size, and amenities. Here are some average costs for wedding venues in Sedona/Flagstaff: ...",
+      "description": "Find your dream wedding venues in Sedona/Flagstaff with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "$11,437",
+        "$1,500",
+        "$1,817",
+        "$3,500",
+        "$1,946",
+        "$6,747"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        78
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sedona/Wedding_Venues_in_SedonaFlagstaff_AZ_-_23_Ven",
+      "scraped_at": "2026-02-22T11:47:25.680050",
+      "status": "ok"
+    }
+  ]
+}

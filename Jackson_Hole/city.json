@@ -1,0 +1,77 @@
+{
+  "city_info": {
+    "city": "Jackson Hole",
+    "country": "Wyoming, USA",
+    "region": "United States",
+    "emoji": "🦌",
+    "vibe": "Grand Teton Views, Dude Ranches, Alpine Meadows, Rustic Western Luxury",
+    "budget_note": "Premium but worth it — dramatic scenery with upscale ranch venues"
+  },
+  "venues": [
+    {
+      "name": "Wedding Venue & Group Events |Jackson Hole, WY | Teton Village",
+      "url": "https://www.tetonprivateresidences.com/jackson-hole-weddings-and-group-events/",
+      "domain": "www.tetonprivateresidences.com",
+      "snippet": "<strong>Teton Private Residences</strong> provides excellent space options for weddings and group celebrations in Jackson Hole, in the ideal setting of Teton Village. Call us today to book your unforgettable event in the beautiful Jackson Hole Mountain Resort.",
+      "description": "Our private residences are ideal for gatherings and group stays, and our neighboring resort has indoor and outdoor venues for meetings, weddings, and events.",
+      "prices": [
+        "$290 per person",
+        "$200 per person",
+        "$295 per passenger",
+        "$260 per driver",
+        "$2,400",
+        "$489"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        16
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Jackson_Hole/Wedding_Venue__Group_Events_Jackson_Hole_WY__",
+      "scraped_at": "2026-02-22T11:59:13.567121",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Jackson, WY - 66 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/jackson-wy/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Planning a wedding with Aman is completely stress-free. A dedicated team assists in venue selection and arrangement, timing, menus, the hiring of professionals for photography, videography, hair and make-up, and entertainment Amangani is s ... For a Jackson Hole event complete with creative cuisine, engaging art exhibitions and expansive views, choose Palate catering at the National Museum of Wildlife Art.",
+      "description": "Find and contact local Wedding Venues in Jackson, WY with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$749",
+        "$1,500",
+        "$1,149 / Wedding",
+        "$12,950 / Wedding",
+        "$200,000",
+        "$10,999"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        50,
+        60,
+        65
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Jackson_Hole/Wedding_Venues_in_Jackson_WY_-_66_Venues__Pri",
+      "scraped_at": "2026-02-22T11:59:34.248458",
+      "status": "ok"
+    }
+  ]
+}

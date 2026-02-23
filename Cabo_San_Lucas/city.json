@@ -1,0 +1,124 @@
+{
+  "city_info": {
+    "city": "Cabo San Lucas",
+    "country": "Mexico",
+    "region": "Mexico & Latin America",
+    "emoji": "🌊",
+    "vibe": "Desert Meets Ocean, Arch Rock, Luxury Cliffside Resorts",
+    "budget_note": "Premium destination — resort packages range widely, many all-inclusive options"
+  },
+  "venues": [
+    {
+      "name": "Private Cabo Wedding Villas | Cabo San Lucas Event Venues",
+      "url": "https://www.suncabo.com/weddings-and-events-approved",
+      "domain": "www.suncabo.com",
+      "snippet": "Book <strong>Sun Cabo</strong>&#x27;s wedding and event-approved villas in Cabo San Lucas for stunning views and top-notch amenities. Contact us today to plan your celebration!",
+      "description": "Book Sun Cabo's wedding and event-approved villas in Cabo San Lucas for stunning views and top-notch amenities. Contact us today to plan your celebration!",
+      "prices": [
+        "$4000",
+        "$2500",
+        "$1500-$2500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        15
+      ],
+      "email": "villas@suncabo.com",
+      "phone": "2500-4000",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cabo_San_Lucas/Private_Cabo_Wedding_Villas__Cabo_San_Lucas_E",
+      "scraped_at": "2026-02-22T11:37:50.217118",
+      "status": "ok"
+    },
+    {
+      "name": "Los Cabos Weddings | Villa La Estancia Cabo San Lucas",
+      "url": "https://cabo.villalaestancia.com/weddings",
+      "domain": "cabo.villalaestancia.com",
+      "snippet": "Villa La Estancia Cabos San Lucas, a dream-like resort overlooking El Arco Rock formation, ensures your beach wedding is beyond perfection with the best wedding planner services and extra services tailored to your liking. Explore our packages and fall in love with a timeless celebration. ... Your wedding is more than a regular event. It is a day you must celebrate with love, and our Mexican wedding packages, including beachfront venues, all décor, and spacious rooms, are your best ally.",
+      "description": "Los Cabos Weddings at Villa La Estancia Cabo San Lucas: Value-added destination wedding packages designed to suit all your wedding & honeymoon needs.",
+      "prices": [
+        "from $90",
+        "$3,990",
+        "from $3,530",
+        "from $3,990",
+        "$3,530",
+        "from $1,950"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "caboweddings@villagroup.com",
+      "phone": "1 877 897 1951",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cabo_San_Lucas/Los_Cabos_Weddings__Villa_La_Estancia_Cabo_Sa",
+      "scraped_at": "2026-02-22T11:38:06.094557",
+      "status": "ok"
+    },
+    {
+      "name": "Cabo San Lucas Weddings | Villa del Palmar Beach Resort Los Cabos",
+      "url": "https://cabo.villadelpalmar.com/weddings",
+      "domain": "cabo.villadelpalmar.com",
+      "snippet": "Our accommodations, idyllic location, and sensational amenities are perfect for Cabo San Lucas weddings, our professional wedding planners are ready to help.",
+      "description": "Our accommodations, idyllic location, and sensational amenities are perfect for Cabo San Lucas weddings, our professional wedding planners are ready to help.",
+      "prices": [
+        "from $90",
+        "$3,990",
+        "$3,530",
+        "$1,800",
+        "$4,520",
+        "$1,950"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "caboweddings@villagroup.com",
+      "phone": "1 877 897 1931",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cabo_San_Lucas/Cabo_San_Lucas_Weddings__Villa_del_Palmar_Bea",
+      "scraped_at": "2026-02-22T11:38:13.955960",
+      "status": "ok"
+    },
+    {
+      "name": "Cabo San Lucas Weddings & Event Venues | Hilton Los Cabos",
+      "url": "https://www.hiltonloscabos.com/weddings/",
+      "domain": "www.hiltonloscabos.com",
+      "snippet": "... Celebrate your 2026 wedding at <strong>Hilton Los Cabos</strong> with this program that includes a preferred rate, air credit, suite upgrade, fireworks, and an anniversary stay by the Sea of Cortez.",
+      "description": "Our venues, expert planning, catering, and jaw-dropping views of the Sea of Cortez combine to make this the ideal place to start your new journey together.",
+      "prices": [
+        "$150",
+        "$70,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "445 117 63.6 21.48 6",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Cabo_San_Lucas/Cabo_San_Lucas_Weddings__Event_Venues__Hilton",
+      "scraped_at": "2026-02-22T11:38:22.528123",
+      "status": "ok"
+    }
+  ]
+}

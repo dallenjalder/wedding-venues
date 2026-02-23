@@ -1,0 +1,25 @@
+{
+  "name": "Wedding Venues in Honolulu, HI - 90 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/honolulu-hi/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Honolulu, HI with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Honolulu, HI with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$2,250",
+    "$4,000 / Wedding",
+    "$5,500",
+    "$3,900 / Wedding",
+    "$3,250",
+    "$1,110"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Oahu/Wedding_Venues_in_Honolulu_HI_-_90_Venues__Pr",
+  "scraped_at": "2026-02-22T01:27:42.118330",
+  "status": "ok"
+}

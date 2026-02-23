@@ -1,0 +1,104 @@
+{
+  "city_info": {
+    "city": "Austin",
+    "country": "Texas, USA",
+    "region": "United States",
+    "emoji": "🎵",
+    "vibe": "Hill Country Ranches, Live Music, Rooftop Terraces, Texas Charm",
+    "budget_note": "Booming scene — wide range from rustic ranches to sleek downtown venues"
+  },
+  "venues": [
+    {
+      "name": "The 16 Best Wedding Packages to Book in Austin, TX | Tagvenue USA",
+      "url": "https://www.tagvenue.com/us/hire/wedding-packages/austin",
+      "domain": "www.tagvenue.com",
+      "snippet": "Planning your dream wedding in Austin? <strong>Tagvenue</strong> has got you covered! You&#x27;ll be spoiled for choice with so many amazing wedding packages in this city. Whether you&#x27;re looking for an industrial chic venue in South Congress or a romantic garden ...",
+      "description": "Explore our fabulous selection of wedding packages in Austin, where southern charm meets vibrant city vibes, and make your dream wedding a reality!",
+      "prices": [
+        "from $350",
+        "$3000",
+        "from $2500",
+        "$5000",
+        "from $6000",
+        "$300"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10,
+        80
+      ],
+      "email": "",
+      "phone": "1 2 3 4 57",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Austin/The_16_Best_Wedding_Packages_to_Book_in_Austi",
+      "scraped_at": "2026-02-22T11:54:58.951440",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Austin, TX - 171 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/austin-tx/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Hotel/Resort/Lodge · The Vineyards at Chappel Lodge · Austin, TX · 250 Capacity · <strong>$1,500 to $8,200 / Wedding</strong> · Surrounded by fields of wildflowers, grand Texas live oak trees, and a California-inspired vineyard, a stunning stonework building ...",
+      "description": "Find and contact local Wedding Venues in Austin, TX with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$1,200 / Wedding",
+        "$2,200",
+        "$4,950",
+        "$1,600 / Wedding",
+        "$800",
+        "$4,050"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        70,
+        350
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Austin/Wedding_Venues_in_Austin_TX_-_171_Venues__Pri",
+      "scraped_at": "2026-02-22T11:55:15.590644",
+      "status": "ok"
+    },
+    {
+      "name": "Winery/Vineyard/Brewery Wedding Venues in Austin, TX - 5 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/winery-vineyard-brewery-weddings/texas/austin/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Winery/Vineyard/Brewery wedding venues in Austin with Wedding Spot, the only site offering instant price estimates.",
+      "description": "Find your dream Winery/Vineyard/Brewery wedding venues in Austin with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "$4,066",
+        "Starting at $1,650",
+        "$2,691",
+        "Starting at $8,148",
+        "$8,148",
+        "$7,039"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        25
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Austin/WineryVineyardBrewery_Wedding_Venues_in_Austi",
+      "scraped_at": "2026-02-22T11:55:20.823236",
+      "status": "ok"
+    }
+  ]
+}

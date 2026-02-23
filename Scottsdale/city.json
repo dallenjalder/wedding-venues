@@ -1,0 +1,88 @@
+{
+  "city_info": {
+    "city": "Scottsdale",
+    "country": "Arizona, USA",
+    "region": "United States",
+    "emoji": "🌄",
+    "vibe": "Desert Luxury Resorts, Saguaro Sunsets, Southwestern Architecture",
+    "budget_note": "Excellent resort packages — very competitive pricing year-round"
+  },
+  "venues": [
+    {
+      "name": "Private Estate Wedding Venues in Phoenix/Scottsdale, AZ - 6 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/private-estate-weddings/arizona/phoenix-scottsdale/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Private Estate wedding venues in Phoenix/Scottsdale with <strong>Wedding Spot</strong>, the only site offering instant price estimates.",
+      "description": "Find your dream Private Estate wedding venues in Phoenix/Scottsdale with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "$11,437",
+        "Starting at $35,211",
+        "Starting at $3,975",
+        "$4,136",
+        "Starting at $4,404",
+        "$6,747"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        78
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Scottsdale/Private_Estate_Wedding_Venues_in_PhoenixScott",
+      "scraped_at": "2026-02-22T11:51:50.050174",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Scottsdale, AZ - 268 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/scottsdale-az/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Scottsdale, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Scottsdale, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$14,750",
+        "$7,000 / Wedding",
+        "$1,500",
+        "$2,200",
+        "$11,150",
+        "$32,800 / Wedding"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Scottsdale/Wedding_Venues_in_Scottsdale_AZ_-_268_Venues_",
+      "scraped_at": "2026-02-22T11:51:54.026048",
+      "status": "ok"
+    },
+    {
+      "name": "Scottsdale, AZ Wedding Venue | Hotel Adeline",
+      "url": "https://www.hoteladeline.com/weddings.htm",
+      "domain": "www.hoteladeline.com",
+      "snippet": "This is why the west was won. Book Now ... <strong>Hotel Adeline</strong> has the vibe for your big day in Scottsdale, with indoor wedding venues, cool guest accommodations, ceremony/reception packages and incredible catering.",
+      "description": "Hotel Adeline has the vibe for your big day in Scottsdale, with indoor wedding venues, cool guest accommodations, ceremony/reception packages and incredible catering.",
+      "prices": [
+        "$500",
+        "starting at $500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        70
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Scottsdale/Scottsdale_AZ_Wedding_Venue__Hotel_Adeline",
+      "scraped_at": "2026-02-22T11:52:05.468851",
+      "status": "ok"
+    }
+  ]
+}

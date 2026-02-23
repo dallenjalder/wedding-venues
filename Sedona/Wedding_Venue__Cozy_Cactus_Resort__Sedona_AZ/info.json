@@ -1,0 +1,33 @@
+{
+  "name": "Wedding Venue | Cozy Cactus Resort | Sedona, AZ",
+  "url": "https://www.cozycactus.com/weddings",
+  "domain": "www.cozycactus.com",
+  "snippet": "Plan your intimate wedding at <strong>Cozy Cactus</strong>. Enjoy exclusive access, stunning views, &amp; full-service planning for up to 30 guests.",
+  "description": "Plan your intimate wedding at Cozy Cactus. Enjoy exclusive access, stunning views, & full-service planning for up to 30 guests.",
+  "prices": [
+    "$21,000-$33,000",
+    "$15,900"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    18,
+    22
+  ],
+  "email": "stay@cozycactus.com",
+  "phone": "928-284-0082",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Sedona/Wedding_Venue__Cozy_Cactus_Resort__Sedona_AZ",
+  "scraped_at": "2026-02-22T11:47:03.481919",
+  "status": "ok"
+}

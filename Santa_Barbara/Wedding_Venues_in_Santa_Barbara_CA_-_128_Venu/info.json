@@ -1,0 +1,28 @@
+{
+  "name": "Wedding Venues in Santa Barbara, CA - 128 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/santa-barbara-ca/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Santa Barbara, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Santa Barbara, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$1,500",
+    "$1,600 / Wedding",
+    "$4,000 / Wedding",
+    "$5,500",
+    "$1,400 / Wedding",
+    "$650"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    200,
+    250
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Santa_Barbara/Wedding_Venues_in_Santa_Barbara_CA_-_128_Venu",
+  "scraped_at": "2026-02-22T01:23:57.184765",
+  "status": "ok"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Wedding Venues in New York, NY - 480 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/new-york-ny/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in New York, NY with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in New York, NY with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$4,000 / Wedding",
+    "$4,298",
+    "$4,440",
+    "$12,500",
+    "$12,250",
+    "$4,650"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    150,
+    200,
+    300
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/New_York_City/Wedding_Venues_in_New_York_NY_-_480_Venues__P",
+  "scraped_at": "2026-02-22T01:28:16.083856",
+  "status": "ok"
+}

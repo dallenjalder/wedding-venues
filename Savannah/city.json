@@ -1,0 +1,69 @@
+{
+  "city_info": {
+    "city": "Savannah",
+    "country": "Georgia, USA",
+    "region": "United States",
+    "emoji": "🌿",
+    "vibe": "Antebellum Mansions, Spanish Moss, Cobblestone Squares",
+    "budget_note": "One of the most affordable charming wedding cities in the South"
+  },
+  "venues": [
+    {
+      "name": "Wedding Venues in Savannah, GA - 61 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/savannah-ga/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Savannah, GA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Savannah, GA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$10,995 / Wedding",
+        "$1,500",
+        "$7,000 / Wedding",
+        "$3,500",
+        "$13,000 / Wedding",
+        "$3,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30,
+        75,
+        150,
+        200
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Savannah/Wedding_Venues_in_Savannah_GA_-_61_Venues__Pr",
+      "scraped_at": "2026-02-22T11:43:14.100526",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Savannah, GA - 26 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/georgia/savannah/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream wedding venues in Savannah with <strong>Wedding Spot</strong>, the only site offering instant price estimates.",
+      "description": "Find your dream wedding venues in Savannah with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "$2,195",
+        "$2,814",
+        "$1,391",
+        "$21,700",
+        "$747",
+        "Starting at $2,195"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Savannah/Wedding_Venues_in_Savannah_GA_-_26_Venues__We",
+      "scraped_at": "2026-02-22T11:43:27.121436",
+      "status": "ok"
+    }
+  ]
+}

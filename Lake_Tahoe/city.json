@@ -1,0 +1,64 @@
+{
+  "city_info": {
+    "city": "Lake Tahoe",
+    "country": "California/Nevada, USA",
+    "region": "United States",
+    "emoji": "🏔️",
+    "vibe": "Alpine Lake, Pine Forests, Mountain Lodge Grandeur, Four Seasons Beauty",
+    "budget_note": "Wide range — lakeside venues vary from rustic to ultra-luxury"
+  },
+  "venues": [
+    {
+      "name": "Top 15 Lake Tahoe Wedding Venues - Charleton Churchill Photography",
+      "url": "https://www.charletonchurchill.com/top-lake-tahoe-wedding-venues/",
+      "domain": "www.charletonchurchill.com",
+      "snippet": "Here are the Top Lake Tahoe Wedding Venues for wedding couples &amp; adventurers around the Lake Tahoe Region compiled by Charleton Churchill.",
+      "description": "Here are the Top Lake Tahoe Wedding Venues for wedding couples & adventurers around the Lake Tahoe Region compiled by Charleton Churchill.",
+      "prices": [
+        "$10,000",
+        "$3,000",
+        "$15,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "lindsay@tahoeblueestate.com",
+      "phone": "(209) 223-0718",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Lake_Tahoe/Top_15_Lake_Tahoe_Wedding_Venues_-_Charleton_",
+      "scraped_at": "2026-02-22T11:57:05.706887",
+      "status": "ok"
+    },
+    {
+      "name": "Private Estate Wedding Venues in Lake Tahoe, NV - 1 Venue | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/private-estate-weddings/nevada/lake-tahoe/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Private Estate wedding venues in Lake Tahoe with <strong>Wedding Spot</strong>, the only site offering instant price estimates.",
+      "description": "Find your dream Private Estate wedding venues in Lake Tahoe with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "Starting at $1,042",
+        "Starting at $4,375",
+        "Starting at $8,350",
+        "$6,205",
+        "Starting at $10,642",
+        "Starting at $899"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Lake_Tahoe/Private_Estate_Wedding_Venues_in_Lake_Tahoe_N",
+      "scraped_at": "2026-02-22T11:57:22.011301",
+      "status": "ok"
+    }
+  ]
+}

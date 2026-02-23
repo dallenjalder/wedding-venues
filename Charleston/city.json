@@ -1,0 +1,123 @@
+{
+  "city_info": {
+    "city": "Charleston",
+    "country": "South Carolina, USA",
+    "region": "United States",
+    "emoji": "🌸",
+    "vibe": "Antebellum Plantations, Harbor Views, Southern Hospitality",
+    "budget_note": "Mid-range — plantations and estates offer excellent value"
+  },
+  "venues": [
+    {
+      "name": "William Aiken House | Historic Charleston Wedding & Event Venue",
+      "url": "https://www.pphgcharleston.com/venues/william-aiken-house/",
+      "domain": "www.pphgcharleston.com",
+      "snippet": "Host an unforgettable event at the historic <strong>William Aiken House</strong> in Charleston, an elegant mansion offering impeccable gardens, ballrooms, and service.",
+      "description": "Host an unforgettable event at the historic <strong>William Aiken House</strong> in Charleston, an elegant mansion offering impeccable gardens, ballrooms, and service.",
+      "prices": [
+        "$692"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/William_Aiken_House__Historic_Charleston_Wedd",
+      "scraped_at": "2026-02-22T11:43:43.979583",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Downtown Charleston SC | Emeline",
+      "url": "https://hotelemeline.com/weddings",
+      "domain": "hotelemeline.com",
+      "snippet": "Whether you’re celebrating the big day, engagement, anniversary or a milestone birthday, Emeline promises to be the consummate host.",
+      "description": "Whether you’re celebrating the big day, engagement, anniversary or a milestone birthday, Emeline promises to be the consummate host.",
+      "prices": [
+        "$10,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30,
+        70,
+        100,
+        180,
+        240
+      ],
+      "email": "",
+      "phone": "240 240 240",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/Wedding_Venues_in_Downtown_Charleston_SC__Eme",
+      "scraped_at": "2026-02-22T11:43:49.671457",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Charleston, SC - 89 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/charleston-sc/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Charleston, SC with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Charleston, SC with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$3,850 / Wedding",
+        "$1,500",
+        "$200/hour",
+        "$7,000 / Wedding",
+        "$3,500",
+        "$200"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        200
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/Wedding_Venues_in_Charleston_SC_-_89_Venues__",
+      "scraped_at": "2026-02-22T11:44:04.282092",
+      "status": "ok"
+    },
+    {
+      "name": "The Waverly",
+      "url": "https://www.thewaverlychs.com/",
+      "domain": "www.thewaverlychs.com",
+      "snippet": "Exclusive use of the venue beginning ... and management of any event to be hired within 60 days of signing a contract with <strong>The Waverly</strong>....",
+      "description": "Wedding and Events Venue in downtown Charleston, SC featuring both indoor and outdoor space for up to 200 guests",
+      "prices": [
+        "$500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        200
+      ],
+      "email": "info@thewaverlychs.com",
+      "phone": "843-737-6033",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/The_Waverly",
+      "scraped_at": "2026-02-22T11:44:09.285399",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Louisiana Castle - Louisiana Castle, the Premier Wedding Castle in the South!",
+  "url": "https://www.louisianacastle.com/",
+  "domain": "www.louisianacastle.com",
+  "snippet": "With breathtaking outdoor ceremonies, elegant receptions in our ballroom, and a throne room for those memorable photographs, <strong>Louisiana Castle</strong> is the ultimate unique venue for couples seeking a wedding filled with fantasy and romance wrapped in one!",
+  "description": "Breathtaking Ceremonies, an elegant Ballroom, photos in the Throne Room, and a night in the Juliet Suite! Louisiana Castle. The perfect place for your wedding!",
+  "prices": [
+    "$375",
+    "$22,500",
+    "$7,500",
+    "$30,700",
+    "$9,600",
+    "$9,050",
+    "$10,600"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    150,
+    350
+  ],
+  "email": "",
+  "phone": "(504) 455-8700",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/New_Orleans/Louisiana_Castle_-_Louisiana_Castle_the_Premi",
+  "scraped_at": "2026-02-22T11:45:49.188586",
+  "status": "ok"
+}

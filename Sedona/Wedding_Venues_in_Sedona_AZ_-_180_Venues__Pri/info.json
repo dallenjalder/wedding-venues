@@ -1,0 +1,31 @@
+{
+  "name": "Wedding Venues in Sedona, AZ - 180 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/sedona-az/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Sedona, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Sedona, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$3,155",
+    "$1,500",
+    "$18,145 / Wedding",
+    "$4,950 / Wedding",
+    "$3,500",
+    "$1,100"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    50,
+    84,
+    150,
+    200,
+    450
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Sedona/Wedding_Venues_in_Sedona_AZ_-_180_Venues__Pri",
+  "scraped_at": "2026-02-22T11:46:57.011548",
+  "status": "ok"
+}

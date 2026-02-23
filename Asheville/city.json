@@ -1,0 +1,72 @@
+{
+  "city_info": {
+    "city": "Asheville",
+    "country": "North Carolina, USA",
+    "region": "United States",
+    "emoji": "🏔️",
+    "vibe": "Blue Ridge Mountains, Arts & Crafts Estates, Bohemian Elegance",
+    "budget_note": "Very affordable mountain venues — a rising favourite for couples"
+  },
+  "venues": [
+    {
+      "name": "Homewood | Historic Montford, Asheville, North Carolina, United States | Venue Report",
+      "url": "https://www.venuereport.com/venue/homewood-event-and-conference-center/",
+      "domain": "www.venuereport.com",
+      "snippet": "Wedding Reception · Birthday Venues ... · Loft / Warehouse Building · read more · Homewood · EST. 2001 · <strong>19 Zillicoa Street, Asheville, NC, United States</strong> ·...",
+      "description": "Homewood is a Wedding Venue in Historic Montford, Asheville, North Carolina, United States. See photos and contact Homewood for a tour.",
+      "prices": [
+        "from $20",
+        "$20/guest"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        110
+      ],
+      "email": "",
+      "phone": ". 2001 19",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Asheville/Homewood__Historic_Montford_Asheville_North_C",
+      "scraped_at": "2026-02-22T11:44:28.107662",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Asheville, NC - 105 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/asheville-nc/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Boasting unsurpassed views of the Western North Carolina Mountains and exciting panoramic views of our beautif ... <strong>Venue at 8470</strong> is ready for bookings <strong>Venue at 8470</strong> is the perfect space for intimate weddings, parties, showers, and more.",
+      "description": "Find and contact local Wedding Venues in Asheville, NC with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$7,000 / Wedding",
+        "$1,500",
+        "$7,562 / Wedding",
+        "$3,500",
+        "$4,950",
+        "$17,500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        70,
+        115
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Asheville/Wedding_Venues_in_Asheville_NC_-_105_Venues__",
+      "scraped_at": "2026-02-22T11:44:49.216741",
+      "status": "ok"
+    }
+  ]
+}

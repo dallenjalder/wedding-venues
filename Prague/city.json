@@ -1,0 +1,68 @@
+{
+  "city_info": {
+    "city": "Prague",
+    "country": "Czech Republic",
+    "region": "Europe",
+    "emoji": "🏛️",
+    "vibe": "Baroque Palaces, Cobblestone Romance, Fairytale Spires",
+    "budget_note": "Exceptional value — historic palace venues at surprisingly low cost"
+  },
+  "venues": [
+    {
+      "name": "Wedding venues in Prague - wedding",
+      "url": "https://mypraguewedding.cz/wedding-in-prague-venues-guide/",
+      "domain": "mypraguewedding.cz",
+      "snippet": "<strong>Lobkowicz Palace</strong> is the only private building in the Prague Castle complex. The hall can accommodate up to 400 guests. The palace has several rooms where you can hold a wedding ceremony and reception.",
+      "description": "Wedding in Prague 2025: the most up-to-date information on wedding venues in Prague and prices The Old Town Hall is a popular wedding venue in Prague. Organizing an official wedding ceremony in the Czech Republic is easy.Choose your date and we will check its availability at the registry office. Booking a date for 2 weeks […]",
+      "prices": [
+        "1050 EUR",
+        "1570 EUR"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30,
+        45,
+        50,
+        60,
+        100,
+        400,
+        800
+      ],
+      "email": "mypraguewedding@seznam.cz",
+      "phone": "+420 773155592",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Prague/Wedding_venues_in_Prague_-_wedding",
+      "scraped_at": "2026-02-22T11:25:13.668550",
+      "status": "ok"
+    },
+    {
+      "name": "Unique Event Venues for Rent in Prague, Czechia",
+      "url": "https://eventflare.io/venues/prague",
+      "domain": "eventflare.io",
+      "snippet": "Discover the most unique event venues in Prague. Book the best event spaces and top-notch local suppliers for your international meeting or conference events.",
+      "description": "Discover the most unique event venues in Prague. Book the best event spaces and top-notch local suppliers for your international meeting or conference events.",
+      "prices": [
+        "£4/ØÓü"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Prague/Unique_Event_Venues_for_Rent_in_Prague_Czechi",
+      "scraped_at": "2026-02-22T11:25:48.083206",
+      "status": "ok"
+    }
+  ]
+}

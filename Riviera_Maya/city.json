@@ -1,0 +1,64 @@
+{
+  "city_info": {
+    "city": "Riviera Maya",
+    "country": "Mexico",
+    "region": "Mexico & Latin America",
+    "emoji": "🐚",
+    "vibe": "Jungle Cenotes, White Sand Beaches, Luxe Eco-Resorts",
+    "budget_note": "All-inclusive packages make budgeting easy — huge range of price points"
+  },
+  "venues": [
+    {
+      "name": "Riviera Maya Wedding Villas on the Beach - Villa Experience",
+      "url": "https://villaexperience.com/riviera-maya-wedding-villas/",
+      "domain": "villaexperience.com",
+      "snippet": "<strong>Villa Experience</strong> and its local partners have planned nearly 400 weddings at luxury villas all over Mexico. We give you a small glimpse of our selection of Riviera Maya wedding villas frequently booked for celebrations and events.",
+      "description": "Plan your destination wedding at Riviera Maya villas on the beach. Luxury wedding venues in Tulum, Playa del Carmen with all-inclusive services.",
+      "prices": [
+        "$4,000-$20,000",
+        "from $4,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30
+      ],
+      "email": "",
+      "phone": "+1 (305) 4292548",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Riviera_Maya/Riviera_Maya_Wedding_Villas_on_the_Beach_-_Vi",
+      "scraped_at": "2026-02-22T11:37:09.451633",
+      "status": "ok"
+    },
+    {
+      "name": "Riviera Maya Destination Weddings & Packages | Destination Weddings",
+      "url": "https://www.destinationweddings.com/destinations/mexico/riviera-maya",
+      "domain": "www.destinationweddings.com",
+      "snippet": "Plan the perfect destination wedding in Riviera Maya. Explore all-inclusive resorts, stunning venues, and custom packages. Bring your dream wedding to life!",
+      "description": "Plan the perfect destination wedding in Riviera Maya. Explore all-inclusive resorts, stunning venues, and custom packages. Bring your dream wedding to life!",
+      "prices": [
+        "$35,000,",
+        "$10,150,",
+        "$2,500",
+        "$500",
+        "$2500",
+        "$10,150",
+        "$35,000",
+        "$8,910",
+        "$8,910,"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "50019699",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Riviera_Maya/Riviera_Maya_Destination_Weddings__Packages__",
+      "scraped_at": "2026-02-22T11:37:18.115774",
+      "status": "ok"
+    }
+  ]
+}

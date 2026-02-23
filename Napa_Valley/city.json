@@ -1,0 +1,85 @@
+{
+  "city_info": {
+    "city": "Napa Valley",
+    "country": "California, USA",
+    "region": "United States",
+    "emoji": "🍇",
+    "vibe": "Estate Wineries, Golden Rolling Hills, Farm-to-Table Elegance",
+    "budget_note": "Wide range — boutique wineries can be very approachable in price"
+  },
+  "venues": [
+    {
+      "name": "The 16 Best Unique Wedding Venues for Rent in San Francisco, CA | Tagvenue USA",
+      "url": "https://www.tagvenue.com/us/hire/unique-wedding-venues/san-francisco",
+      "domain": "www.tagvenue.com",
+      "snippet": "Find and book a special place to celebrate your love story ... Say “I do” in San Francisco, one of the most beautiful cities in the world. With amazing locations such as the Napa Valley among its most popular wedding destinations, it’s no wonder that San Francisco boasts the most unique wedding venues in the U.S.",
+      "description": "Tired of cookie-cutter wedding venues? Looking for a venue that adds something extra to your event? Check out our list of unique wedding spaces in SF!",
+      "prices": [
+        "from $350",
+        "from $2500",
+        "from $2000",
+        "From $1400",
+        "from $450",
+        "from $1400",
+        "$1100"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10,
+        30,
+        60,
+        70,
+        700
+      ],
+      "email": "",
+      "phone": "1 2 3 4 45",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Napa_Valley/The_16_Best_Unique_Wedding_Venues_for_Rent_in",
+      "scraped_at": "2026-02-22T11:42:37.620588",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venue in Napa | Napa Valley Wedding Packages | Banquet Hall | Event Space",
+      "url": "https://www.fairviewevents.com/napa",
+      "domain": "www.fairviewevents.com",
+      "snippet": "Tax and optional gratuities are not included. Minimums may apply. Classic. Elegant. Effortless. Celebrate Life’s Moments at <strong>Fairview Napa Valley</strong> – where breathtaking Napa County views, serene landscapes, and a touch of rustic magic provide the perfect backdrop for your special gathering.",
+      "description": "Fairview Weddings & Events",
+      "prices": [
+        "$1,500",
+        "$1,300",
+        "$600",
+        "$12,500",
+        "$49 per Located",
+        "$10,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "napa@fairviewevents.com",
+      "phone": "2026 - 2027 5",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Napa_Valley/Wedding_Venue_in_Napa__Napa_Valley_Wedding_Pa",
+      "scraped_at": "2026-02-22T11:42:45.009285",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Pricing — Santa Barbara Classic Weddings",
+  "url": "https://www.santabarbaraclassicweddings.com/pricing",
+  "domain": "www.santabarbaraclassicweddings.com",
+  "snippet": "(NOTE: An added fee adjustment of $25 for other locations/venues in the Santa Barbara area only. NOTE: The “Joyful” package does not apply to elopements in Ojai or the Santa Ynez Valley…the fees for those out-of-town elopements start at $700 plus a travel fee of $100 - see details below). Patrice Handley to officiate a simple and warm Marriage Ceremony for a wedding of UP TO 25 GUESTS",
+  "description": "Browse the 3 packages I offer.",
+  "prices": [
+    "Starting at $700",
+    "$700",
+    "$650",
+    "$800",
+    "Starting at $450",
+    "$100"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    25
+  ],
+  "email": "",
+  "phone": "2025 - 2026",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Santa_Barbara/Pricing__Santa_Barbara_Classic_Weddings",
+  "scraped_at": "2026-02-21T23:27:41.275843",
+  "status": "ok"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Wedding Venues in Sonoma, CA - 180 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/sonoma-ca/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Sonoma, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Sonoma, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$14,750",
+    "$1,200 / Wedding",
+    "$1,500",
+    "$10,950",
+    "$3,500",
+    "$4,950"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    130,
+    150
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Sonoma/Wedding_Venues_in_Sonoma_CA_-_180_Venues__Pri",
+  "scraped_at": "2026-02-22T11:51:30.046649",
+  "status": "ok"
+}

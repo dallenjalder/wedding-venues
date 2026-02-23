@@ -1,0 +1,36 @@
+{
+  "name": "Wedding Venue & Group Events |Jackson Hole, WY | Teton Village",
+  "url": "https://www.tetonprivateresidences.com/jackson-hole-weddings-and-group-events/",
+  "domain": "www.tetonprivateresidences.com",
+  "snippet": "<strong>Teton Private Residences</strong> provides excellent space options for weddings and group celebrations in Jackson Hole, in the ideal setting of Teton Village. Call us today to book your unforgettable event in the beautiful Jackson Hole Mountain Resort.",
+  "description": "Our private residences are ideal for gatherings and group stays, and our neighboring resort has indoor and outdoor venues for meetings, weddings, and events.",
+  "prices": [
+    "$290 per person",
+    "$200 per person",
+    "$295 per passenger",
+    "$260 per driver",
+    "$2,400",
+    "$489"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    16
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Jackson_Hole/Wedding_Venue__Group_Events_Jackson_Hole_WY__",
+  "scraped_at": "2026-02-22T11:59:13.567121",
+  "status": "ok"
+}

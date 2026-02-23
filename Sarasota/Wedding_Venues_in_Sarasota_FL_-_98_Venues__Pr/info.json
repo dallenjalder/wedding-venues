@@ -1,0 +1,28 @@
+{
+  "name": "Wedding Venues in Sarasota, FL - 98 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/sarasota-fl/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Sarasota, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Sarasota, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$1,500",
+    "$3,500",
+    "$4,950",
+    "$11,150",
+    "$36,000 / Wedding",
+    "$4,100 / Wedding"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    70,
+    180
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Sarasota/Wedding_Venues_in_Sarasota_FL_-_98_Venues__Pr",
+  "scraped_at": "2026-02-22T12:02:42.636772",
+  "status": "ok"
+}

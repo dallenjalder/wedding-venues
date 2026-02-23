@@ -1,0 +1,35 @@
+{
+  "name": "wedding packages — CASA DE LA NOCHE",
+  "url": "https://www.casadelanoche.com/wedding-packages",
+  "domain": "www.casadelanoche.com",
+  "snippet": "Overall, the Casa de la Noche wedding package is designed to provide couples with an affordable, customizable and memorable wedding experience in the heart of San Miguel de Allende.",
+  "description": "Are you dreaming of a fun filled wedding in a stunning Mexican destination? Let Casa de la Noche be the backdrop for your unforgettable wedding celebration in the romance capital of Mexico!",
+  "prices": [
+    "$28,000",
+    "$25,000",
+    "starting at $25,000",
+    "$30,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    40,
+    85
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/San_Miguel_de_Allende/wedding_packages__CASA_DE_LA_NOCHE",
+  "scraped_at": "2026-02-22T01:18:55.722335",
+  "status": "ok"
+}

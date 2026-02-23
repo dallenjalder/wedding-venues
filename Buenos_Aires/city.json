@@ -1,0 +1,43 @@
+{
+  "city_info": {
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "region": "Mexico & Latin America",
+    "emoji": "💫",
+    "vibe": "Tango, Grand European Architecture, Steakhouse Romance",
+    "budget_note": "Exceptional value due to exchange rates — world-class at low cost"
+  },
+  "venues": [
+    {
+      "name": "Casa Cavia | Buenos Aires, Ciudad Autónoma de Buenos Aires, Argentina, Palermo | Venue Report",
+      "url": "https://www.venuereport.com/venue/casa-cavia/",
+      "domain": "www.venuereport.com",
+      "snippet": "Wedding Reception · Birthday Venues · Corporate Venues · Baby Shower Venues · Barns · Hotels / Resorts · Restaurants · Camping / Glamping · Boutique Hotel · Castle / Château / Manor · Estate / Mansion / Villa · Historic Building · Penthouse / Rooftop ·",
+      "description": "Casa Cavia is a Product Launch Venue in Buenos Aires, Ciudad Autónoma de Buenos Aires, Argentina, Palermo. See photos and contact Casa Cavia for a tour.",
+      "prices": [
+        "$100",
+        "$150",
+        "from $100"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Buenos_Aires/Casa_Cavia__Buenos_Aires_Ciudad_Autónoma_de_B",
+      "scraped_at": "2026-02-22T11:41:16.675082",
+      "status": "ok"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Wedding Venues in Telluride, CO - 122 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/telluride-co/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Telluride, CO with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Telluride, CO with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$2,987",
+    "$7,000 / Wedding",
+    "$1,500",
+    "$220 / Wedding",
+    "$3,500",
+    "$200"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    120,
+    200
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Telluride/Wedding_Venues_in_Telluride_CO_-_122_Venues__",
+  "scraped_at": "2026-02-22T12:04:14.344420",
+  "status": "ok"
+}

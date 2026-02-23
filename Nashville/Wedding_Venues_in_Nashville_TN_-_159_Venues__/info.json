@@ -1,0 +1,29 @@
+{
+  "name": "Wedding Venues in Nashville, TN - 159 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/nashville-tn/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Nashville, TN with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Nashville, TN with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$7,000 / Wedding",
+    "$4,950",
+    "$3,250",
+    "$6,000 / Wedding",
+    "$4,000",
+    "$1,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    60,
+    190,
+    200
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Nashville/Wedding_Venues_in_Nashville_TN_-_159_Venues__",
+  "scraped_at": "2026-02-22T11:49:42.631908",
+  "status": "ok"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "The Elia | Downtown Wilmington Wedding Venue with Pricing",
+  "url": "https://www.theeliawilmington.com/weddings-at-the-elia",
+  "domain": "www.theeliawilmington.com",
+  "snippet": "Book a Tour Now! ... We know the importance of making the wedding day feel like the two of you, which is why we designed a space carefully curated to fit all of your needs and easily match your wedding design. We offer two wedding packages for couples, and are the only venue in Wilmington that offers an “All-Inclusive Wedding Package” which saves clients time, money and streamlines the planning process.",
+  "description": "Plan your dream wedding in Wilmington, NC, with our customizable packages \r\nand dedicated staff to make your big day truly unforgettable.",
+  "prices": [
+    "$19,000",
+    "$100 Per person",
+    "$6,000",
+    "$21,000",
+    "$17,500",
+    "$15 per person"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    175
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Wilmington/The_Elia__Downtown_Wilmington_Wedding_Venue_w",
+  "scraped_at": "2026-02-22T12:05:32.886608",
+  "status": "ok"
+}

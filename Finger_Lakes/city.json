@@ -1,0 +1,77 @@
+{
+  "city_info": {
+    "city": "Finger Lakes",
+    "country": "New York, USA",
+    "region": "United States",
+    "emoji": "🏞️",
+    "vibe": "Lakeside Wineries, Cascading Waterfalls, Upstate New York Charm",
+    "budget_note": "Very affordable wine country — a hidden gem vs Napa prices"
+  },
+  "venues": [
+    {
+      "name": "Finger Lakes Wedding Venues | Wedding Venues In Finger Lakes, NY",
+      "url": "https://www.innsofaurora.com/gather/wedding/",
+      "domain": "www.innsofaurora.com",
+      "snippet": "Reserve <strong>the Inns of Aurora</strong> for a luxurious wedding at one of the most unique, historic, and beautiful Finger Lakes wedding venues. Contact us for more info.",
+      "description": "Reserve the Inns of Aurora for a luxurious wedding at one of the most unique, historic, and beautiful Finger Lakes wedding venues. Contact us for more info.",
+      "prices": [
+        "$200 per person",
+        "starting at $200",
+        "FROM $2,000",
+        "$3,500",
+        "FROM $3,500",
+        "Package FROM $2,000",
+        "FROM $40",
+        "$5,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        15,
+        50,
+        200
+      ],
+      "email": "",
+      "phone": "315.364.8888",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Finger_Lakes/Finger_Lakes_Wedding_Venues__Wedding_Venues_I",
+      "scraped_at": "2026-02-22T11:50:00.806146",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Finger Lakes, NY - 51 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/new-york/finger-lakes/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream wedding venues in Finger Lakes with <strong>Wedding Spot</strong>, the only site offering instant price estimates.",
+      "description": "Find your dream wedding venues in Finger Lakes with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "$6,807",
+        "$5,954",
+        "$2,080",
+        "$2,054",
+        "$3,605",
+        "Starting at $8,947"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Finger_Lakes/Wedding_Venues_in_Finger_Lakes_NY_-_51_Venues",
+      "scraped_at": "2026-02-22T11:50:23.005320",
+      "status": "ok"
+    }
+  ]
+}

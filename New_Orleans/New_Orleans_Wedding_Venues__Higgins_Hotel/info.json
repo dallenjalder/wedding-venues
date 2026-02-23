@@ -1,0 +1,26 @@
+{
+  "name": "New Orleans Wedding Venues | Higgins Hotel",
+  "url": "https://www.higginshotelnola.com/best-wedding-venues-in-new-orleans",
+  "domain": "www.higginshotelnola.com",
+  "snippet": "Poised to become New Orleans’ premier venue for weddings, the <strong>Higgins Hotel and Event Center</strong> pairs exquisite, era-inspired settings with an unmatched level of service and hospitality.",
+  "description": "Higgins Hotel has breathtaking venues available, from ballrooms to rooftop lounges featuring the New Orleans skyline. Start planning your special day with us.",
+  "prices": [
+    "$25,000",
+    "$22,000",
+    "$250 per shoot",
+    "$7500"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    75
+  ],
+  "email": "",
+  "phone": "1 2 3 4 5 6 7 8 9 1",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/New_Orleans/New_Orleans_Wedding_Venues__Higgins_Hotel",
+  "scraped_at": "2026-02-22T11:46:25.816541",
+  "status": "ok"
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Wedding Venues in Seneca Falls, NY - 153 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/seneca-falls-ny/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Seneca Falls, NY with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Seneca Falls, NY with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$5,998",
+    "$1,500",
+    "$650",
+    "$6,900",
+    "$200",
+    "$5,500"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    60,
+    134,
+    150,
+    170,
+    650
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Finger_Lakes/Wedding_Venues_in_Seneca_Falls_NY_-_153_Venue",
+  "scraped_at": "2026-02-21T23:29:20.262249",
+  "status": "ok"
+}

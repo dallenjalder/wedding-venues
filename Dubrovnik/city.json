@@ -1,0 +1,48 @@
+{
+  "city_info": {
+    "city": "Dubrovnik",
+    "country": "Croatia",
+    "region": "Europe",
+    "emoji": "🌅",
+    "vibe": "Medieval City Walls, Adriatic Sea Views, Old-World Drama",
+    "budget_note": "Surprisingly affordable vs Italy — stunning for the price"
+  },
+  "venues": [
+    {
+      "name": "DUBROVNIK WEDDING PACKAGES",
+      "url": "https://www.love-gracefully.com/wedding-packages/croatia-dubrovnik/",
+      "domain": "www.love-gracefully.com",
+      "snippet": "Diamond (€3,990) includes everything from Gold plus: extended 3-hour videography (3 social media reels), exclusive access to <strong>Sponza Palace</strong>’s private courtyard (if selected as venue), priority booking of premium vendors, and enhanced ceremony ...",
+      "description": "Croatia Wedding Packages - Organize your dream vow renewal, elopement or wedding in Dubrovnik. Tailor-made ceremony in a medieval city.",
+      "prices": [
+        "€3,990",
+        "€2,770",
+        "€1,840",
+        "€100",
+        "€200",
+        "from €1,090"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        15
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Dubrovnik/DUBROVNIK_WEDDING_PACKAGES",
+      "scraped_at": "2026-02-22T11:21:56.334379",
+      "status": "ok"
+    }
+  ]
+}

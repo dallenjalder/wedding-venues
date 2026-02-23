@@ -1,0 +1,46 @@
+{
+  "name": "Discover Lisbon's Top Wedding Venues & Packages (2025)",
+  "url": "https://chasstudios.com/discover-the-best-wedding-venues-in-lisbon-portugal/",
+  "domain": "chasstudios.com",
+  "snippet": "Nestled on Tamariz Beach in Estoril, <strong>Forte da Cruz Beach Castle</strong> offers a stunning ceremony area and a terrace for cocktail hour with sea views. Guests can enjoy a spacious disco room for partying and a large tent for the wedding dinner.",
+  "description": "Our team spent 20 hours compiling 2025 package and pricing information from Lisbon's top wedding venues, plus a cost comparison sheet.",
+  "prices": [
+    "$13,081",
+    "$11,370",
+    "$13,317",
+    "$300",
+    "$13,679",
+    "$8,651",
+    "Cost: $150",
+    "$2,000 – $5,500",
+    "$5,500",
+    "$7,600",
+    "Cost: $900",
+    "$25,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    10,
+    36,
+    75,
+    80,
+    100,
+    150,
+    152,
+    200,
+    250,
+    280
+  ],
+  "email": "office@photo.com",
+  "phone": "818-758-4076",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Lisbon/Discover_Lisbons_Top_Wedding_Venues__Packages",
+  "scraped_at": "2026-02-22T11:22:31.650710",
+  "status": "ok"
+}

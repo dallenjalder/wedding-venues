@@ -1,0 +1,31 @@
+{
+  "name": "Wedding Venue Pricing - Chateau 1800 - Savannah GA",
+  "url": "https://chateau1800.com/wedding-pricing/",
+  "domain": "chateau1800.com",
+  "snippet": "Let the professionals at <strong>Chateau 1800</strong> in Savannah, GA create a custom wedding or event package that fits your pricing budget.",
+  "description": "Let the professionals at Chateau 1800 in Savannah, GA create a custom wedding or event package that fits your pricing budget.",
+  "prices": [
+    "$11,250",
+    "$6,750",
+    "$10,995",
+    "$7,995",
+    "$6,250",
+    "$8,500"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "(912) 482-0462 1800",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Savannah/Wedding_Venue_Pricing_-_Chateau_1800_-_Savann",
+  "scraped_at": "2026-02-22T01:20:54.060139",
+  "status": "ok"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Event & Wedding Venue in Wilmington | Station No.2 Firehouse",
+  "url": "https://stationno2.com/",
+  "domain": "stationno2.com",
+  "snippet": "Planning an event can be overwhelming. <strong>Station No.2</strong> is here to ensure booking your Wilmington event venue is the easiest part. We are excited to connect you with our tried &amp; trusted local vendor list.",
+  "description": "Station No.2 is a boutique event & wedding venue in Downtown Wilmington, NC. The renovated fire station venue for weddings and celebrations.",
+  "prices": [
+    "$4800 - $5600",
+    "$2900",
+    "$4800",
+    "$3900",
+    "$5600",
+    "$5200"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "1 2 3 4 5 6 7 8 9 1",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Wilmington/Event__Wedding_Venue_in_Wilmington__Station_N",
+  "scraped_at": "2026-02-22T12:05:25.186161",
+  "status": "ok"
+}

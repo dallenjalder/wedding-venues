@@ -1,0 +1,31 @@
+{
+  "name": "The Waverly",
+  "url": "https://www.thewaverlychs.com/",
+  "domain": "www.thewaverlychs.com",
+  "snippet": "Exclusive use of the venue beginning ... and management of any event to be hired within 60 days of signing a contract with <strong>The Waverly</strong>....",
+  "description": "Wedding and Events Venue in downtown Charleston, SC featuring both indoor and outdoor space for up to 200 guests",
+  "prices": [
+    "$500"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    200
+  ],
+  "email": "info@thewaverlychs.com",
+  "phone": "843-737-6033",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/The_Waverly",
+  "scraped_at": "2026-02-22T11:44:09.285399",
+  "status": "ok"
+}

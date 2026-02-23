@@ -1,0 +1,25 @@
+{
+  "name": "Wedding Venues in Scottsdale, AZ - 268 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/scottsdale-az/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Scottsdale, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Scottsdale, AZ with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$14,750",
+    "$7,000 / Wedding",
+    "$1,500",
+    "$2,200",
+    "$11,150",
+    "$32,800 / Wedding"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Scottsdale/Wedding_Venues_in_Scottsdale_AZ_-_268_Venues_",
+  "scraped_at": "2026-02-22T11:51:54.026048",
+  "status": "ok"
+}

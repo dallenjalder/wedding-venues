@@ -1,0 +1,34 @@
+{
+  "name": "Sarasota Wedding Venues | The Ritz-Carlton, Sarasota",
+  "url": "https://www.ritzcarlton.com/en/hotels/srqrz-the-ritz-carlton-sarasota/weddings/",
+  "domain": "www.ritzcarlton.com",
+  "snippet": "When it comes to meetings and conferences, <strong>The Ritz-Carlton, Sarasota</strong> sets the stage for success. Our wedding reception venue in Sarasota, FL, features nearly 60,000-sq-ft of event venues and planning services.",
+  "description": "When it comes to meetings and conferences, The Ritz-Carlton, Sarasota sets the stage for success. Our wedding reception venue in Sarasota, FL, features nearly 60,000-sq-ft of event venues and planning services.",
+  "prices": [
+    "$215",
+    "$4,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    10,
+    200,
+    300
+  ],
+  "email": "",
+  "phone": "+1 941-309-2000",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Sarasota/Sarasota_Wedding_Venues__The_Ritz-Carlton_Sar",
+  "scraped_at": "2026-02-22T12:03:07.179260",
+  "status": "ok"
+}

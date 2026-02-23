@@ -1,0 +1,167 @@
+{
+  "city_info": {
+    "city": "New Orleans",
+    "country": "Louisiana, USA",
+    "region": "United States",
+    "emoji": "🎷",
+    "vibe": "French Quarter Courtyards, Jazz & Second Lines, Creole Grandeur",
+    "budget_note": "Unique and surprisingly affordable — incredible food & music included"
+  },
+  "venues": [
+    {
+      "name": "Louisiana Castle - Louisiana Castle, the Premier Wedding Castle in the South!",
+      "url": "https://www.louisianacastle.com/",
+      "domain": "www.louisianacastle.com",
+      "snippet": "With breathtaking outdoor ceremonies, elegant receptions in our ballroom, and a throne room for those memorable photographs, <strong>Louisiana Castle</strong> is the ultimate unique venue for couples seeking a wedding filled with fantasy and romance wrapped in one!",
+      "description": "Breathtaking Ceremonies, an elegant Ballroom, photos in the Throne Room, and a night in the Juliet Suite! Louisiana Castle. The perfect place for your wedding!",
+      "prices": [
+        "$375",
+        "$22,500",
+        "$7,500",
+        "$30,700",
+        "$9,600",
+        "$9,050",
+        "$10,600"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        150,
+        350
+      ],
+      "email": "",
+      "phone": "(504) 455-8700",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_Orleans/Louisiana_Castle_-_Louisiana_Castle_the_Premi",
+      "scraped_at": "2026-02-22T11:45:49.188586",
+      "status": "ok"
+    },
+    {
+      "name": "20 Fairy-Tale Castle Wedding Venues in America for a Dreamy Wedding",
+      "url": "https://www.marthastewart.com/7914194/fairy-tale-castle-wedding-venues-america",
+      "domain": "www.marthastewart.com",
+      "snippet": "What We Love: Black-and-white checkerboard flooring and floor-to-ceiling windows give the space a festive, New Orleans-style air. Book It: From $1,500, louisianaoldstatecapitol.org ... If you&#x27;re looking for ocean views with regal comfort, then try this massive estate, once home to the Guggenheim family and comprised of several castle-like mansions that overlook the Long Island Sound.",
+      "description": "Dream of getting married in a castle? Here, we round up the best wedding castle venues in the United States.",
+      "prices": [
+        "$4,900,",
+        "From $285",
+        "$1,500,",
+        "From $4,900,",
+        "from $1,800,",
+        "$300"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        100,
+        300,
+        500,
+        600
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_Orleans/20_Fairy-Tale_Castle_Wedding_Venues_in_Americ",
+      "scraped_at": "2026-02-22T11:46:03.472769",
+      "status": "ok"
+    },
+    {
+      "name": "Hotel/Resort Wedding Venues in New Orleans, LA - 24 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/hotel-resort-weddings/louisiana/new-orleans/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Hotel/Resort wedding venues in New Orleans with <strong>Wedding Spot</strong>, the only site offering instant price estimates.",
+      "description": "Find your dream Hotel/Resort wedding venues in New Orleans with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "Starting at $31,405",
+        "$6,794",
+        "$3,355",
+        "Starting at $2,908",
+        "$16,620",
+        "$3,904"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        900
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_Orleans/HotelResort_Wedding_Venues_in_New_Orleans_LA_",
+      "scraped_at": "2026-02-22T11:46:14.472265",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in New Orleans, LA - 193 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/new-orleans-la/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in New Orleans, LA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in New Orleans, LA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$7,000 / Wedding",
+        "$2,200",
+        "$800",
+        "$1,650 / Wedding",
+        "$72,258 / Wedding",
+        "$5,750"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_Orleans/Wedding_Venues_in_New_Orleans_LA_-_193_Venues",
+      "scraped_at": "2026-02-22T11:46:23.115069",
+      "status": "ok"
+    },
+    {
+      "name": "New Orleans Wedding Venues | Higgins Hotel",
+      "url": "https://www.higginshotelnola.com/best-wedding-venues-in-new-orleans",
+      "domain": "www.higginshotelnola.com",
+      "snippet": "Poised to become New Orleans’ premier venue for weddings, the <strong>Higgins Hotel and Event Center</strong> pairs exquisite, era-inspired settings with an unmatched level of service and hospitality.",
+      "description": "Higgins Hotel has breathtaking venues available, from ballrooms to rooftop lounges featuring the New Orleans skyline. Start planning your special day with us.",
+      "prices": [
+        "$25,000",
+        "$22,000",
+        "$250 per shoot",
+        "$7500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        75
+      ],
+      "email": "",
+      "phone": "1 2 3 4 5 6 7 8 9 1",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_Orleans/New_Orleans_Wedding_Venues__Higgins_Hotel",
+      "scraped_at": "2026-02-22T11:46:25.816541",
+      "status": "ok"
+    }
+  ]
+}

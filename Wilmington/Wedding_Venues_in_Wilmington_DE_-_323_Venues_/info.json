@@ -1,0 +1,32 @@
+{
+  "name": "Wedding Venues in Wilmington, DE - 323 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/wilmington-de/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Wilmington, DE with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Wilmington, DE with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$950",
+    "$900 / Wedding",
+    "$3,500",
+    "$740",
+    "$4,500 / Wedding",
+    "$380"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    40,
+    65,
+    190,
+    200,
+    275,
+    350
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Wilmington/Wedding_Venues_in_Wilmington_DE_-_323_Venues_",
+  "scraped_at": "2026-02-22T12:04:59.076986",
+  "status": "ok"
+}

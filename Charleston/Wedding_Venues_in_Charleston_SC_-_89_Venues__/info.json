@@ -1,0 +1,27 @@
+{
+  "name": "Wedding Venues in Charleston, SC - 89 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/charleston-sc/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Charleston, SC with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Charleston, SC with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$3,850 / Wedding",
+    "$1,500",
+    "$200/hour",
+    "$7,000 / Wedding",
+    "$3,500",
+    "$200"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    200
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Charleston/Wedding_Venues_in_Charleston_SC_-_89_Venues__",
+  "scraped_at": "2026-02-22T11:44:04.282092",
+  "status": "ok"
+}

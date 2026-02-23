@@ -1,0 +1,131 @@
+{
+  "city_info": {
+    "city": "Tulum",
+    "country": "Mexico",
+    "region": "Mexico & Latin America",
+    "emoji": "🌿",
+    "vibe": "Mayan Ruins, Cenotes, Bohemian Eco-Luxury Jungle Retreats",
+    "budget_note": "Boutique eco venues — mid-range to high-end, incredibly unique"
+  },
+  "venues": [
+    {
+      "name": "Tulum Wedding Venue and Photography Guide",
+      "url": "https://www.karibjorn.com/tulum-wedding",
+      "domain": "www.karibjorn.com",
+      "snippet": "Address: Carr. <strong>Tulum-Boca Paila Km 9.5, Tulum Beach, Zona Hotelera, 77760 Tulum, Q.R., Mexico</strong> ... A private villa awaits you amidst the enchanted and authentic ambiance of Nest, accentuated by original architecture and a serene beach location.",
+      "description": "Learn more about how to get married in paradise, aka Tulum, Mexico. \r\nDiscover our wedding packages and get in touch to book your destination \r\ndream wedding!",
+      "prices": [
+        "$6,000",
+        "$4,750",
+        "$125 per guest",
+        "$15,000",
+        "$18,000",
+        "$30,"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "+52 984 871 3333",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Tulum/Tulum_Wedding_Venue_and_Photography_Guide",
+      "scraped_at": "2026-02-22T11:39:28.825822",
+      "status": "ok"
+    },
+    {
+      "name": "Tulum Wedding Villa Rentals on the Beach",
+      "url": "https://villaexperience.com/tulum-wedding-villa-rentals/",
+      "domain": "villaexperience.com",
+      "snippet": "Five Tulum Beach Villas, ideal for Weddings &amp; Events! Discover the unparalleled degree of creativity and design of Mahayana. Unveil the transcendental essence and design of the Mahayana Homes, the new trend in private residential rentals by the beach.",
+      "description": "Are you looking for wedding villa rentals on the beach in Tulum? Would you like to have a special event with friends or family?",
+      "prices": [
+        "$500 per additional",
+        "$2500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10,
+        25,
+        120
+      ],
+      "email": "",
+      "phone": "+1 (305) 4292548",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Tulum/Tulum_Wedding_Villa_Rentals_on_the_Beach",
+      "scraped_at": "2026-02-22T11:39:46.910458",
+      "status": "ok"
+    },
+    {
+      "name": "Tulum Wedding Packages & All Inclusive Venues 2026 — Amansala",
+      "url": "https://www.amansala.com/wedding-brochure",
+      "domain": "www.amansala.com",
+      "snippet": "We offer discounted room blocks for weddings booking four nights or more. For a more intimate experience, you can opt for a full buyout of our Chica property, which includes 25 rooms and 43 beds. If you can visit Tulum before your wedding, we invite you to pay 50% off room rates. If there is bad weather, we have many options at Amansala, including two indoor spaces that can accommodate large groups and be transformed into beautiful party and dining venues.",
+      "description": "Our Tulum wedding venue has 70 rooms, ranging from deluxe beachfront rooms \r\nto family rooms, and offers all-inclusive, affordable wedding packages.",
+      "prices": [
+        "$900–$1,500",
+        "$650",
+        "$1,250",
+        "$2,500",
+        "$25 per person",
+        "starting from $900"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        150
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Tulum/Tulum_Wedding_Packages__All_Inclusive_Venues_",
+      "scraped_at": "2026-02-22T11:39:52.384747",
+      "status": "ok"
+    },
+    {
+      "name": "Tulum Destination Weddings & Packages | Destination Weddings",
+      "url": "https://www.destinationweddings.com/destinations/mexico/tulum",
+      "domain": "www.destinationweddings.com",
+      "snippet": "Booking an all inclusive Tulum wedding simplifies planning and ensures your celebration is seamless. With everything included in one price, you can focus on enjoying your day while the resort takes care of the details. Do I need a wedding planner for a Tulum wedding? Do I need a wedding planner for a Tulum wedding? - Hiring a planner familiar with Tulum wedding venues ensures your big day runs smoothly.",
+      "description": "Plan the perfect destination wedding in Tulum. Explore all-inclusive resorts, stunning venues, and custom packages. Bring your dream wedding to life!",
+      "prices": [
+        "$6,200",
+        "$2,500",
+        "$500",
+        "$35,000",
+        "$2500",
+        "$6,200,",
+        "$8,910",
+        "$8,910,"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "50019699",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Tulum/Tulum_Destination_Weddings__Packages__Destina",
+      "scraped_at": "2026-02-22T11:40:13.548065",
+      "status": "ok"
+    }
+  ]
+}

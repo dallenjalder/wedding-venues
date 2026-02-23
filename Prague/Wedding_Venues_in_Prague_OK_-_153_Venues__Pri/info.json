@@ -1,0 +1,29 @@
+{
+  "name": "Wedding Venues in Prague, OK - 153 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/prague-ok/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Prague, OK with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Prague, OK with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$1,500",
+    "$1,895",
+    "$4,000 / Wedding",
+    "$5,400 / Wedding",
+    "$3,900 / Wedding",
+    "$2,250"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    28,
+    50,
+    270
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Prague/Wedding_Venues_in_Prague_OK_-_153_Venues__Pri",
+  "scraped_at": "2026-02-22T01:16:18.879438",
+  "status": "ok"
+}

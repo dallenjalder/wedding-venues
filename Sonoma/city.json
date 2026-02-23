@@ -1,0 +1,65 @@
+{
+  "city_info": {
+    "city": "Sonoma",
+    "country": "California, USA",
+    "region": "United States",
+    "emoji": "🌻",
+    "vibe": "Intimate Wine Country, Farm Estates, Relaxed California Elegance",
+    "budget_note": "Slightly more affordable than Napa with equally gorgeous settings"
+  },
+  "venues": [
+    {
+      "name": "Sonoma Coast Villa | Venue - Bodega, CA | Wedding Spot",
+      "url": "https://www.wedding-spot.com/venue/55/sonoma-coast-villa/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Price this venue to get your estimate, no strings attached.PRICE THIS VENUE ... Our spacious outdoor event space is perfect for social distancing. Please contact us for more information. ***************************************************************************************************************************************** The Italian inspired Sonoma Coast Villa is located on a 60-acre resort just east of Bodega Bay.",
+      "description": "Contact Sonoma Coast Villa in Bodega, with weddings starting at $13,204 for 50 guests. Customize your own price, browse photos and special offers.",
+      "prices": [
+        "$13,205",
+        "$1,500",
+        "$500/Hour",
+        "STARTING AT $13,205",
+        "$5,000",
+        "$2,500"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        250
+      ],
+      "email": "",
+      "phone": "707-876-9818",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sonoma/Sonoma_Coast_Villa__Venue_-_Bodega_CA__Weddin",
+      "scraped_at": "2026-02-22T11:51:19.244459",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Sonoma, CA - 180 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/sonoma-ca/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Sonoma, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Sonoma, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$14,750",
+        "$1,200 / Wedding",
+        "$1,500",
+        "$10,950",
+        "$3,500",
+        "$4,950"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        130,
+        150
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sonoma/Wedding_Venues_in_Sonoma_CA_-_180_Venues__Pri",
+      "scraped_at": "2026-02-22T11:51:30.046649",
+      "status": "ok"
+    }
+  ]
+}

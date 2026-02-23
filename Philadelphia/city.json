@@ -1,0 +1,165 @@
+{
+  "city_info": {
+    "city": "Philadelphia",
+    "country": "Pennsylvania, USA",
+    "region": "United States",
+    "emoji": "🏛️",
+    "vibe": "Historic Ballrooms, Industrial Lofts, Art Museums, Colonial Grandeur",
+    "budget_note": "More affordable than NYC with equally stunning historic venues"
+  },
+  "venues": [
+    {
+      "name": "Stunning Castle and Estate Wedding Venues in the Philadelphia Area",
+      "url": "https://www.phillymag.com/philadelphia-wedding/stunning-castle-and-estate-wedding-venues-in-the-philadelphia-area/",
+      "domain": "www.phillymag.com",
+      "snippet": "... The perfect midpoint venue to accommodate guests traveling from both Philadelphia and New York City, <strong>Park Chateau Estate &amp; Gardens</strong> sits upon 15 acres of manicured lawns and a lovely estate.",
+      "description": "Take a look through our list of local castle and estate wedding venues to find the venue that can turn your special day into something out of a storybook.",
+      "prices": [
+        "$110",
+        "$168",
+        "$26,000",
+        "$18,000",
+        "$6 per person",
+        "from $1700"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        150,
+        175,
+        200,
+        240,
+        250,
+        350
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Philadelphia/Stunning_Castle_and_Estate_Wedding_Venues_in_",
+      "scraped_at": "2026-02-22T12:06:08.639601",
+      "status": "ok"
+    },
+    {
+      "name": "Waterfront Wedding Venue in Philadelphia | Pen Ryn Estate",
+      "url": "https://penrynestate.com/",
+      "domain": "penrynestate.com",
+      "snippet": "<strong>Pen Ryn Estate is home to three stunning waterfront venues – Pen Ryn Mansion</strong>, River’s Edge, and Belle Voir Manor – perfect for every kind of occasion.",
+      "description": "<strong>Pen Ryn Estate is home to three stunning waterfront venues – Pen Ryn Mansion</strong>, River’s Edge, and Belle Voir Manor – perfect for every kind of occasion.",
+      "prices": [
+        "$194"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Philadelphia/Waterfront_Wedding_Venue_in_Philadelphia__Pen",
+      "scraped_at": "2026-02-22T12:06:24.478807",
+      "status": "ok"
+    },
+    {
+      "name": "Mansion Wedding Venues in Philadelphia, PA - 5 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/mansion-weddings/pennsylvania/philadelphia/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Mansion wedding venues in Philadelphia with <strong>Wedding Spot</strong>, the only site offering instant price estimates.",
+      "description": "Find your dream Mansion wedding venues in Philadelphia with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "Starting at $1,650",
+        "$4,252",
+        "Starting at $1,972",
+        "Starting at $7,520",
+        "$13,941",
+        "$7,520"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Philadelphia/Mansion_Wedding_Venues_in_Philadelphia_PA_-_5",
+      "scraped_at": "2026-02-22T12:06:26.417323",
+      "status": "ok"
+    },
+    {
+      "name": "The 16 Best Small Wedding Venues for Rent in Philadelphia, PA | Tagvenue USA",
+      "url": "https://www.tagvenue.com/us/hire/small-wedding-venues/philadelphia",
+      "domain": "www.tagvenue.com",
+      "snippet": "On a hunt for an intimate wedding venue? Check out our selection of small and micro wedding spaces in Philadelphia and book the one that you fall in love with!",
+      "description": "On a hunt for an intimate wedding venue? Check out our selection of small and micro wedding spaces in Philadelphia and book the one that you fall in love with!",
+      "prices": [
+        "$950",
+        "$3000",
+        "from $2500",
+        "$120",
+        "From $950",
+        "From $1000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10,
+        30,
+        50,
+        70,
+        80,
+        100,
+        250
+      ],
+      "email": "",
+      "phone": "1 2 3 4 44",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Philadelphia/The_16_Best_Small_Wedding_Venues_for_Rent_in_",
+      "scraped_at": "2026-02-22T12:06:31.182571",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Philadelphia, PA - 292 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/philadelphia-pa/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "You&#x27;ll find our hotel less than two miles from Philadelphia International Airport and a short drive fr ... <strong>The Victorian Banquet Hall</strong> will serve as Germantown&#x27;s newest and premier Venue for Upscale Weddings, Baby Showers, Adult Affairs, and ...",
+      "description": "Find and contact local Wedding Venues in Philadelphia, PA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$950",
+        "$220 / Wedding",
+        "$1,200 / Wedding",
+        "$1,500",
+        "$4,950",
+        "$35,000 / Wedding"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Philadelphia/Wedding_Venues_in_Philadelphia_PA_-_292_Venue",
+      "scraped_at": "2026-02-22T12:06:38.560430",
+      "status": "ok"
+    }
+  ]
+}

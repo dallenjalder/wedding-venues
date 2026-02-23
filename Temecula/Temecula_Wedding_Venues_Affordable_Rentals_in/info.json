@@ -1,0 +1,36 @@
+{
+  "name": "Temecula Wedding Venues: Affordable Rentals in Wine Country | Giggster",
+  "url": "https://giggster.com/find/temecula--ca/wedding",
+  "domain": "giggster.com",
+  "snippet": "Browse 35 stunning Temecula wedding venues from <strong>$45/hr</strong>. Book vineyard, ranch, and exclusive spaces for your perfect wedding day in Temecula Wine Country. Reserve now!",
+  "description": "Browse 14 stunning Temecula wedding venues from $45 USD/hr. Book vineyard, ranch, and exclusive spaces for your perfect wedding day in Temecula Wine Country. Reserve now!",
+  "prices": [
+    "$200",
+    "$500",
+    "$1,250",
+    "$225",
+    "$150",
+    "$600"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    80
+  ],
+  "email": "contact@giggster.com",
+  "phone": "5.0 ( 5 ) 60",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Temecula/Temecula_Wedding_Venues_Affordable_Rentals_in",
+  "scraped_at": "2026-02-22T00:02:08.576535",
+  "status": "ok"
+}

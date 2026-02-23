@@ -1,0 +1,131 @@
+{
+  "city_info": {
+    "city": "New York City",
+    "country": "New York, USA",
+    "region": "United States",
+    "emoji": "🌆",
+    "vibe": "Skyline Views, Rooftop Glamour, Iconic Ballrooms, Industrial Chic",
+    "budget_note": "High-end market — but off-peak and outer boroughs offer real deals"
+  },
+  "venues": [
+    {
+      "name": "OHEKA CASTLE | Historic Hotel in Huntington Long Island",
+      "url": "https://www.oheka.com/",
+      "domain": "www.oheka.com",
+      "snippet": "Today, <strong>OHEKA CASTLE</strong> celebrates in 21st century style and enjoys the reputation as one of the most coveted and prestigious wedding venues in the world, voted #1 Most Unforgettable Wedding Venue by WE TV.",
+      "description": "The prize jewel of historic hotels in Long Island, New York, OHEKA CASTLE is the most sought-after getaway and wedding location in Long Island's famous Gold Coast.",
+      "prices": [
+        "$295",
+        "$300 per Brick"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "reservations@oheka.com",
+      "phone": "631-659-1400",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_York_City/OHEKA_CASTLE__Historic_Hotel_in_Huntington_Lo",
+      "scraped_at": "2026-02-22T11:53:46.164628",
+      "status": "ok"
+    },
+    {
+      "name": "The 16 Best Wedding Packages to Book in New York City, NY | Tagvenue USA",
+      "url": "https://www.tagvenue.com/us/hire/wedding-packages/new-york-city",
+      "domain": "www.tagvenue.com",
+      "snippet": "The Ivory On Park, located at 12 Park St in Brooklyn, NY, is a premier rooftop and raw event space, ideal for weddings and other special events. Situated within Bond Collective - Bushwick, this three-story venue offers exclusive Check availability",
+      "description": "Elevate your wedding experience in NYC with exclusive wedding packages. Discover our extensive listings and host your special day effortlessly.",
+      "prices": [
+        "from $2500",
+        "$200",
+        "from $125",
+        "from $450",
+        "from $105",
+        "$5000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10
+      ],
+      "email": "",
+      "phone": "1 2 3 ... 24 849",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_York_City/The_16_Best_Wedding_Packages_to_Book_in_New_Y",
+      "scraped_at": "2026-02-22T11:53:59.384180",
+      "status": "ok"
+    },
+    {
+      "name": "Best wedding venues in New York | From $50",
+      "url": "https://www.headbox.com/us/hire/new-york-us/new-york/wedding",
+      "domain": "www.headbox.com",
+      "snippet": "The dedicated event staff takes care of all the logistics and provides access to some of the best caterers, florists, and bakers in the city. The largest event space, the Grand Ballroom, can accommodate up to 750 guests. ... Wed in the wonder of New York, where each venue is more than just a space to rent; it’s the beginning of a lifelong story. Book your fairytale backdrop in New York and hire a setting that sparkles with as much promise as your nuptial bliss.",
+      "description": "Rent the best wedding venues in New York for a day so special, even your in-laws will be speechless.",
+      "prices": [
+        "From $50"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        60,
+        165,
+        180,
+        250,
+        350,
+        500,
+        750
+      ],
+      "email": "",
+      "phone": ") 2000 1 2 3 4 5 ..",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_York_City/Best_wedding_venues_in_New_York__From_50",
+      "scraped_at": "2026-02-22T11:54:10.533797",
+      "status": "ok"
+    },
+    {
+      "name": "Winery/Vineyard/Brewery Wedding Venues in New York - 5 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/winery-vineyard-brewery-weddings/new-york/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Winery/Vineyard/Brewery wedding venues in New York with Wedding Spot, the only site offering instant price estimates.",
+      "description": "Find your dream Winery/Vineyard/Brewery wedding venues in New York with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "$6,807",
+        "$8,638",
+        "Starting at $23,934",
+        "Starting at $78,953",
+        "$2,080",
+        "Starting at $17,733"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/New_York_City/WineryVineyardBrewery_Wedding_Venues_in_New_Y",
+      "scraped_at": "2026-02-22T11:54:29.362079",
+      "status": "ok"
+    }
+  ]
+}

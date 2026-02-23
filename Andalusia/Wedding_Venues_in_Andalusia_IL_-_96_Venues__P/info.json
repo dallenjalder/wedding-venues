@@ -1,0 +1,32 @@
+{
+  "name": "Wedding Venues in Andalusia, IL - 96 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/andalusia-il/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Andalusia, IL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Andalusia, IL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$7,000 / Wedding",
+    "$900 / Wedding",
+    "$2,200",
+    "$200",
+    "$3,500",
+    "$1,100"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    24,
+    250,
+    300,
+    350,
+    400,
+    500
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Andalusia/Wedding_Venues_in_Andalusia_IL_-_96_Venues__P",
+  "scraped_at": "2026-02-22T11:24:56.600243",
+  "status": "ok"
+}

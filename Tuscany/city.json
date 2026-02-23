@@ -1,0 +1,50 @@
+{
+  "city_info": {
+    "city": "Tuscany",
+    "country": "Italy",
+    "region": "Europe",
+    "emoji": "🍷",
+    "vibe": "Rolling Vineyards, Rustic Stone Villas, Golden-Hour Perfection",
+    "budget_note": "Mid-range to luxury — countryside farms often very reasonable"
+  },
+  "venues": [
+    {
+      "name": "Wedding Venue Tuscany, Castellello di Ristonchi — La Lista",
+      "url": "https://www.lalista.com/venues/tuscany/castello-di-ristonchi",
+      "domain": "www.lalista.com",
+      "snippet": "<strong>Castello di Ristonchi</strong> is a 1,000-year-old Tuscan castle surrounded by olive groves and rolling hills. With sweeping sunset views, an inviting pool, and on-site accommodation for up to 100 guests, Ristonchi is a place made for creating unforgettable ...",
+      "description": "Castello di Ristonchi is a majestic 1,000-year-old castle only 1 hour from \r\nFlorence airport, a stunning Tuscan wedding venue offering couples an \r\nunrivalled all-inclusive experience. Catering for weddings of up to 150 \r\nguests, they offer exceptional in-house cuisine. Host your ceremony in the \r\nbeautiful onsite chapel or a civil ceremony in one of their several indoor \r\nand outdoor spaces.",
+      "prices": [
+        "from €62,500",
+        "€78,800",
+        "€62,500 – €179,500,",
+        "€62,500",
+        "€179,500",
+        "€45,000,"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        50,
+        80,
+        100
+      ],
+      "email": "info@ristonchi.com",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Tuscany/Wedding_Venue_Tuscany_Castellello_di_Ristonch",
+      "scraped_at": "2026-02-22T11:19:50.484372",
+      "status": "ok"
+    }
+  ]
+}

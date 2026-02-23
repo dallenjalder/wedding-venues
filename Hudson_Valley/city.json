@@ -1,0 +1,37 @@
+{
+  "city_info": {
+    "city": "Hudson Valley",
+    "country": "New York, USA",
+    "region": "United States",
+    "emoji": "🍂",
+    "vibe": "Gilded Age Mansions, Apple Orchards, Hudson River Views",
+    "budget_note": "More affordable than NYC with stunning historic estate options"
+  },
+  "venues": [
+    {
+      "name": "Hotel/Resort Wedding Venues in Westchester/Hudson Valley, NY - 11 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/hotel-resort-weddings/new-york/westchester-hudson-valley/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream Hotel/Resort wedding venues in Westchester/Hudson Valley with <strong>Wedding Spot</strong>, the only site offering instant price estimates.",
+      "description": "Find your dream Hotel/Resort wedding venues in Westchester/Hudson Valley with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "$8,638",
+        "Starting at $23,934",
+        "Starting at $78,953",
+        "$10,157",
+        "$13,509",
+        "Starting at $17,733"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Hudson_Valley/HotelResort_Wedding_Venues_in_WestchesterHuds",
+      "scraped_at": "2026-02-22T11:45:29.314335",
+      "status": "ok"
+    }
+  ]
+}

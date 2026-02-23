@@ -1,0 +1,58 @@
+{
+  "city_info": {
+    "city": "Santa Fe",
+    "country": "New Mexico, USA",
+    "region": "United States",
+    "emoji": "🏜️",
+    "vibe": "Adobe Architecture, Desert Art Scene, Turquoise Skies, Pueblo Style",
+    "budget_note": "Very affordable and distinctive — unique Southwest aesthetic"
+  },
+  "venues": [
+    {
+      "name": "Wedding Venues in Santa Fe, NM - 70 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/santa-fe-nm/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "... <strong>THE PARK at Winrock Town Center</strong> offers a unique and versatile event space that is perfect for all your special occasions. Located in the heart of the city, our venue provides a beautiful and elegant setting for weddings, corporate events, p",
+      "description": "Find and contact local Wedding Venues in Santa Fe, NM with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$7,000 / Wedding",
+        "$1,500",
+        "$200",
+        "$3,000",
+        "$1,600 / Wedding",
+        "$800"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        75,
+        125
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Santa_Fe/Wedding_Venues_in_Santa_Fe_NM_-_70_Venues__Pr",
+      "scraped_at": "2026-02-22T11:59:56.011728",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding & Event Venue | Willowynn Barn | Santa Fe, Texas",
+      "url": "https://www.willowynnbarn.com/",
+      "domain": "www.willowynnbarn.com",
+      "snippet": "BOOK A TOUR! Welcome to Willowynn, where timeless elegance meets natural beauty. Nestled perfectly between the city and the sea in the heart of Santa Fe, Texas, our story began in 2019 when the Slivinski family created this enchanting venue. With an all white interior along with a beautifully designed bridal suite and a fun grooms room, our modern farmhouse wedding and event venue is the perfect place for any event.",
+      "description": "BOOK A TOUR! Welcome to Willowynn, where timeless elegance meets natural beauty. Nestled perfectly between the city and the sea in the heart of Santa Fe, Texas, our story began in 2019 when the Slivinski family created this enchanting venue. With an all white interior along with a beautifully designed bridal suite and a fun grooms room, our modern farmhouse wedding and event venue is the perfect place for any event.",
+      "prices": [
+        "$689"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Santa_Fe/Wedding__Event_Venue__Willowynn_Barn__Santa_F",
+      "scraped_at": "2026-02-22T12:00:00.345821",
+      "status": "ok"
+    }
+  ]
+}

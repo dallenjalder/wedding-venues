@@ -1,0 +1,68 @@
+{
+  "city_info": {
+    "city": "Palm Beach",
+    "country": "Florida, USA",
+    "region": "United States",
+    "emoji": "💎",
+    "vibe": "Old Money Elegance, Oceanfront Estates, Private Clubs, Manicured Gardens",
+    "budget_note": "Premium destination — among the most exclusive wedding markets in the US"
+  },
+  "venues": [
+    {
+      "name": "Wedding Venues in Palm Beach, FL - 97 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/palm-beach-fl/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Palm Beach, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Palm Beach, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$14,750",
+        "$1,200 / Wedding",
+        "$1,500",
+        "$6,900",
+        "$2,200",
+        "$4,950"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30,
+        40,
+        270,
+        550,
+        700
+      ],
+      "email": "",
+      "phone": "268 1690",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Palm_Beach/Wedding_Venues_in_Palm_Beach_FL_-_97_Venues__",
+      "scraped_at": "2026-02-22T11:58:30.621666",
+      "status": "ok"
+    },
+    {
+      "name": "Palm Beach Gardens, Florida Wedding Venues",
+      "url": "https://www.wedding-spot.com/wedding-venues/florida/palm-beach-gardens/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Find your dream wedding venues in Florida with Wedding Spot, the only site offering instant price estimates.",
+      "description": "Find your dream wedding venues in Florida with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "Starting at $28,557",
+        "Starting at $9,128",
+        "$9,954",
+        "$3,933",
+        "$4,853",
+        "Starting at $16,252"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Palm_Beach/Palm_Beach_Gardens_Florida_Wedding_Venues",
+      "scraped_at": "2026-02-22T11:58:52.251947",
+      "status": "ok"
+    }
+  ]
+}

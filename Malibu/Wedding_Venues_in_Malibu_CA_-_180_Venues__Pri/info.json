@@ -1,0 +1,34 @@
+{
+  "name": "Wedding Venues in Malibu, CA - 180 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/malibu-ca/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Malibu, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Malibu, CA with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$7,000 / Wedding",
+    "$47,000 / Wedding",
+    "$10,704",
+    "$3,748",
+    "$14,000",
+    "$4,500 / Wedding",
+    "$500",
+    "$1,500 / Wedding",
+    "$500 - $1,500 per event",
+    "$750 - $1,500 per event"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    150,
+    160,
+    180,
+    350
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Malibu/Wedding_Venues_in_Malibu_CA_-_180_Venues__Pri",
+  "scraped_at": "2026-02-22T12:00:41.350087",
+  "status": "ok"
+}

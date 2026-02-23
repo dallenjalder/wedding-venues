@@ -1,0 +1,31 @@
+{
+  "name": "Wedding Venues in Hilton Head Island, SC - 180 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/hilton-head-island-sc/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Hilton Head Island, SC with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Hilton Head Island, SC with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$1,648",
+    "$7,000 / Wedding",
+    "$1,500",
+    "$950",
+    "$10,995 / Wedding",
+    "$3,500"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    30,
+    75,
+    150,
+    200,
+    250
+  ],
+  "email": "",
+  "phone": "1223 8.6",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Hilton_Head/Wedding_Venues_in_Hilton_Head_Island_SC_-_180",
+  "scraped_at": "2026-02-22T12:01:48.277037",
+  "status": "ok"
+}

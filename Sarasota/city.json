@@ -1,0 +1,101 @@
+{
+  "city_info": {
+    "city": "Sarasota",
+    "country": "Florida, USA",
+    "region": "United States",
+    "emoji": "🎭",
+    "vibe": "Gulf Coast Sunsets, Arts Scene, Ringling Estate, White Sand Beaches",
+    "budget_note": "More affordable than Miami — stunning Gulf venues at reasonable prices"
+  },
+  "venues": [
+    {
+      "name": "Wedding Venues in Sarasota, FL - 98 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/sarasota-fl/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Sarasota, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Sarasota, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$1,500",
+        "$3,500",
+        "$4,950",
+        "$11,150",
+        "$36,000 / Wedding",
+        "$4,100 / Wedding"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        70,
+        180
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sarasota/Wedding_Venues_in_Sarasota_FL_-_98_Venues__Pr",
+      "scraped_at": "2026-02-22T12:02:42.636772",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Sarasota, FL - 11 Venues | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/florida/sarasota/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Resorts and Hotels: Sarasota and its surrounding areas offer various resorts and hotels that can serve as wedding venues.",
+      "description": "Find your dream wedding venues in Florida with Wedding Spot, the only site offering instant price estimates.",
+      "prices": [
+        "Starting at $28,557",
+        "Starting at $9,128",
+        "$9,954",
+        "$2,200",
+        "$3,933",
+        "Starting at $16,252"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        200
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sarasota/Wedding_Venues_in_Sarasota_FL_-_11_Venues__We",
+      "scraped_at": "2026-02-22T12:02:47.564527",
+      "status": "ok"
+    },
+    {
+      "name": "Sarasota Wedding Venues | The Ritz-Carlton, Sarasota",
+      "url": "https://www.ritzcarlton.com/en/hotels/srqrz-the-ritz-carlton-sarasota/weddings/",
+      "domain": "www.ritzcarlton.com",
+      "snippet": "When it comes to meetings and conferences, <strong>The Ritz-Carlton, Sarasota</strong> sets the stage for success. Our wedding reception venue in Sarasota, FL, features nearly 60,000-sq-ft of event venues and planning services.",
+      "description": "When it comes to meetings and conferences, The Ritz-Carlton, Sarasota sets the stage for success. Our wedding reception venue in Sarasota, FL, features nearly 60,000-sq-ft of event venues and planning services.",
+      "prices": [
+        "$215",
+        "$4,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        10,
+        200,
+        300
+      ],
+      "email": "",
+      "phone": "+1 941-309-2000",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Sarasota/Sarasota_Wedding_Venues__The_Ritz-Carlton_Sar",
+      "scraped_at": "2026-02-22T12:03:07.179260",
+      "status": "ok"
+    }
+  ]
+}

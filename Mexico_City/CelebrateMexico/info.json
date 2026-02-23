@@ -1,0 +1,34 @@
+{
+  "name": "CelebrateMexico",
+  "url": "https://www.celebratemexico.com/",
+  "domain": "www.celebratemexico.com",
+  "snippet": "Punta de Mita (Puerto Vallarta Pacific Coast) 50-Guest Wedding from $24,992 USD Exclusive Luxury Villa in the Most Elite Destination → 12 Overnight Guests in 6 Suites → 70 Total Event Guests → Villa from: $15,995.00 for 3-Nights → Event from: $164.00 per Person → PVR International Airport: 40-Min. Drive → Fly Direct: Los Angeles, Phoenix, Dallas, Denver, Minneapolis, Chicago, San Francisco, Houston, Seattle, Atlanta &amp; More ... Zihuatanejo (Pacific Coast) 50-Guest Wedding from $26,495 USD Stunning Oceanfront &amp; Mountain Views → 18 Overnight Guests in 7 Suites → 70 Total Event Guests → Villa from: $17,995.00 for 4-Nights → Event from: $170.00 per Person → ZIH International Airport: 25-Min.",
+  "description": "Zihuatanejo (Pacific Coast)50-Guest Wedding from $22,959 USDStunning Ocean, Sunset & Jungle Views→  14 Overnight Guests in 7 Suites & Rooms→  100 Total Event Guests→Villa from: $12,995.00 for 5-Nights→  Event from: $148.00 per Person→  ZIH International Airport: 25-Min. Drive→  Fly Direct: Los Angeles, Dallas, Houston, San Francisco",
+  "prices": [
+    "$110",
+    "$129",
+    "$19,618",
+    "$17,447",
+    "$20,245",
+    "$11,995"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_07.jpg",
+    "img_08.jpg",
+    "img_09.jpg",
+    "img_10.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Mexico_City/CelebrateMexico",
+  "scraped_at": "2026-02-22T11:33:58.090946",
+  "status": "ok"
+}

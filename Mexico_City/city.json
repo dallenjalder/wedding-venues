@@ -1,0 +1,128 @@
+{
+  "city_info": {
+    "city": "Mexico City",
+    "country": "Mexico",
+    "region": "Mexico & Latin America",
+    "emoji": "🌆",
+    "vibe": "Colonial Mansions, Rooftop Gardens, Art Deco Grandeur",
+    "budget_note": "Exceptionally affordable for the caliber — world-class venues at low cost"
+  },
+  "venues": [
+    {
+      "name": "CelebrateMexico",
+      "url": "https://www.celebratemexico.com/",
+      "domain": "www.celebratemexico.com",
+      "snippet": "Punta de Mita (Puerto Vallarta Pacific Coast) 50-Guest Wedding from $24,992 USD Exclusive Luxury Villa in the Most Elite Destination → 12 Overnight Guests in 6 Suites → 70 Total Event Guests → Villa from: $15,995.00 for 3-Nights → Event from: $164.00 per Person → PVR International Airport: 40-Min. Drive → Fly Direct: Los Angeles, Phoenix, Dallas, Denver, Minneapolis, Chicago, San Francisco, Houston, Seattle, Atlanta &amp; More ... Zihuatanejo (Pacific Coast) 50-Guest Wedding from $26,495 USD Stunning Oceanfront &amp; Mountain Views → 18 Overnight Guests in 7 Suites → 70 Total Event Guests → Villa from: $17,995.00 for 4-Nights → Event from: $170.00 per Person → ZIH International Airport: 25-Min.",
+      "description": "Zihuatanejo (Pacific Coast)50-Guest Wedding from $22,959 USDStunning Ocean, Sunset & Jungle Views→  14 Overnight Guests in 7 Suites & Rooms→  100 Total Event Guests→Villa from: $12,995.00 for 5-Nights→  Event from: $148.00 per Person→  ZIH International Airport: 25-Min. Drive→  Fly Direct: Los Angeles, Dallas, Houston, San Francisco",
+      "prices": [
+        "$110",
+        "$129",
+        "$19,618",
+        "$17,447",
+        "$20,245",
+        "$11,995"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mexico_City/CelebrateMexico",
+      "scraped_at": "2026-02-22T11:33:58.090946",
+      "status": "ok"
+    },
+    {
+      "name": "Private Estate Wedding Venues in Mexico - 0 Venue | Wedding Spot",
+      "url": "https://www.wedding-spot.com/wedding-venues/private-estate-weddings/mexico/",
+      "domain": "www.wedding-spot.com",
+      "snippet": "Do your destination wedding right at <strong>Hotel Xcaret Mexico</strong>! ... Sultry chic marries elegance at Breathless Cabo San Lucas Resort &amp; Spa , making it the ultimate romantic destination for your wedding festivities. ... Embrace the natural beauty of Mexico for your destination wedding at Dreams Bahia ...",
+      "description": "Find your dream wedding venue with Wedding Spot, the only site offering instant price estimates across thousands of wedding locations.",
+      "prices": [
+        "$3,868",
+        "Starting at $9,824",
+        "$18,006",
+        "Starting at $18,006",
+        "Starting at $3,868",
+        "$8,507"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mexico_City/Private_Estate_Wedding_Venues_in_Mexico_-_0_V",
+      "scraped_at": "2026-02-22T11:34:07.205838",
+      "status": "ok"
+    },
+    {
+      "name": "Luxury Intimate Wedding Venue in Roma Norte | Colima 71 Hotel",
+      "url": "https://www.colima71.com/celebrations",
+      "domain": "www.colima71.com",
+      "snippet": "Book your destination wedding at <strong>Colima 71,</strong> a luxury intimate venue in Roma Norte. Ideal for exclusive celebrations in CDMX.",
+      "description": "Book your destination wedding at Colima 71, a luxury intimate venue in Roma Norte. Ideal for exclusive celebrations in CDMX.",
+      "prices": [
+        "$8,500"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "+52 56 3956 2787",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mexico_City/Luxury_Intimate_Wedding_Venue_in_Roma_Norte__",
+      "scraped_at": "2026-02-22T11:34:13.561308",
+      "status": "ok"
+    },
+    {
+      "name": "Mexico City Wedding Packages and Venues",
+      "url": "https://www.destinationweddings.com/destinations/mexico/mexico-city",
+      "domain": "www.destinationweddings.com",
+      "snippet": "Top Mexico City wedding venues include <strong>Barcelo Mexico Reforma and Fiesta Inn Centro Historico</strong>. These venues combine stunning architecture, exceptional service, and comprehensive wedding packages to bring your vision to life.",
+      "description": "Plan the perfect destination wedding in Mexico City. Explore all-inclusive resorts, stunning venues, and custom packages. Bring your dream wedding to life!",
+      "prices": [
+        "$10,000",
+        "$40,000",
+        "$2,500",
+        "$500",
+        "$2500",
+        "$35,000",
+        "$8,910",
+        "$8,910,"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": "50019699",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mexico_City/Mexico_City_Wedding_Packages_and_Venues",
+      "scraped_at": "2026-02-22T11:34:20.980592",
+      "status": "ok"
+    }
+  ]
+}

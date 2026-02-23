@@ -1,0 +1,29 @@
+{
+  "name": "Wedding Venues in Miami, FL - 269 Venues | Pricing | Availability",
+  "url": "https://www.eventective.com/miami-fl/wedding-venues/",
+  "domain": "www.eventective.com",
+  "snippet": "Find and contact local Wedding Venues in Miami, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "description": "Find and contact local Wedding Venues in Miami, FL with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+  "prices": [
+    "$4,950",
+    "$800",
+    "$649 / Wedding",
+    "$1,250",
+    "$26,925 / Wedding",
+    "$11,000"
+  ],
+  "raw_price_text": "",
+  "capacity": [
+    40,
+    250,
+    500
+  ],
+  "email": "",
+  "phone": "",
+  "images": [
+    "img_01.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Miami/Wedding_Venues_in_Miami_FL_-_269_Venues__Pric",
+  "scraped_at": "2026-02-22T11:58:18.632346",
+  "status": "ok"
+}

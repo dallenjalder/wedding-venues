@@ -1,0 +1,103 @@
+{
+  "city_info": {
+    "city": "Nashville",
+    "country": "Tennessee, USA",
+    "region": "United States",
+    "emoji": "🎸",
+    "vibe": "Historic Plantations, Rooftop Bars, Country Music & Glam",
+    "budget_note": "Great value — diverse venues from barns to ballrooms"
+  },
+  "venues": [
+    {
+      "name": "Cedarwood Weddings | Nashville, Tennessee, United States | Venue Report",
+      "url": "https://www.venuereport.com/venue/cedarwood-weddings/",
+      "domain": "www.venuereport.com",
+      "snippet": "Boutique Hotel · Castle / Château / Manor · Estate / Mansion / Villa · Historic Building · Penthouse / Rooftop · Winery / Vineyard · Loft / Warehouse Building · read more · <strong>Cedarwood Weddings</strong> · EST.",
+      "description": "Cedarwood Weddings is a Wedding Venue in Nashville, Tennessee, United States. See photos and contact Cedarwood Weddings for a tour.",
+      "prices": [
+        "from $40"
+      ],
+      "raw_price_text": "",
+      "capacity": [],
+      "email": "",
+      "phone": ". 2006 3831",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Nashville/Cedarwood_Weddings__Nashville_Tennessee_Unite",
+      "scraped_at": "2026-02-22T11:49:08.810844",
+      "status": "ok"
+    },
+    {
+      "name": "Weddings in Metro Parks | Nashville.gov",
+      "url": "https://www.nashville.gov/departments/parks/permits-rentals-and-reservations/weddings",
+      "domain": "www.nashville.gov",
+      "snippet": "To book a wedding at the <strong>Two Rivers Mansion</strong> email [email protected] or call 629-254-7405 for reservation assistance.",
+      "description": "Note: Reservations are not being taken for Centennial Art Center Courtyard and Herb Garden at this time. Helpful information for planning a wedding in...",
+      "prices": [
+        "$300 per day",
+        "$250 per day",
+        "$180 per hour",
+        "$250",
+        "$900 per day",
+        "$750 per day"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        30
+      ],
+      "email": "",
+      "phone": "615-862-8400.",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Nashville/Weddings_in_Metro_Parks__Nashvillegov",
+      "scraped_at": "2026-02-22T11:49:27.896062",
+      "status": "ok"
+    },
+    {
+      "name": "Wedding Venues in Nashville, TN - 159 Venues | Pricing | Availability",
+      "url": "https://www.eventective.com/nashville-tn/wedding-venues/",
+      "domain": "www.eventective.com",
+      "snippet": "Find and contact local Wedding Venues in Nashville, TN with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "description": "Find and contact local Wedding Venues in Nashville, TN with pricing, packages, and availability for your wedding ceremony and reception. Great for wedding planning!",
+      "prices": [
+        "$7,000 / Wedding",
+        "$4,950",
+        "$3,250",
+        "$6,000 / Wedding",
+        "$4,000",
+        "$1,000"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        60,
+        190,
+        200
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Nashville/Wedding_Venues_in_Nashville_TN_-_159_Venues__",
+      "scraped_at": "2026-02-22T11:49:42.631908",
+      "status": "ok"
+    }
+  ]
+}

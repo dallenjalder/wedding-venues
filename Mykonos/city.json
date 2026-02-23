@@ -1,0 +1,86 @@
+{
+  "city_info": {
+    "city": "Mykonos",
+    "country": "Greece",
+    "region": "Europe",
+    "emoji": "💃",
+    "vibe": "Cycladic Windmills, Luxury Beach Clubs, Crystal Aegean, Vibrant Nightlife",
+    "budget_note": "High-end — one of Europe's most glamorous wedding islands"
+  },
+  "venues": [
+    {
+      "name": "Mykonos Wedding Packages | The Wedding Travel Company",
+      "url": "https://www.theweddingtravelcompany.com/destinations/europe-weddings/greece-weddings/mykonos-weddings",
+      "domain": "www.theweddingtravelcompany.com",
+      "snippet": "Are you wanting to enjoy a wedding in Greece full of luxury resorts, beachfront venues, private villas and traditional chapels? If so then our Mykonos wedding packages might be the thing for you.",
+      "description": "We have a fantastic range of Mykonos wedding packages with a choice of locations.",
+      "prices": [
+        "£21859",
+        "From £21859",
+        "£11029",
+        "From £11029",
+        "£18699",
+        "£28109"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        1000
+      ],
+      "email": "",
+      "phone": "0800 0911 141",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mykonos/Mykonos_Wedding_Packages__The_Wedding_Travel_",
+      "scraped_at": "2026-02-22T11:27:19.206163",
+      "status": "ok"
+    },
+    {
+      "name": "VIBHŪ Villas Mykonos | Kalafati, Greece | Venue Report",
+      "url": "https://www.venuereport.com/venue/alegria-mykonos/",
+      "domain": "www.venuereport.com",
+      "snippet": "Retreats: Corporate, Spa, Wellness, Etc. ... Workshops: Creative, Photo, Etc. <strong>VIBHŪ Villas Mykonos</strong>is an exclusive estate, nestled between two of the most hip beaches of the island, Kalo Livadi &amp; Kalafatis.",
+      "description": "VIBHŪ Villas Mykonos is a Wedding Venue in Kalafati, Greece. See photos and contact VIBHŪ Villas Mykonos for a tour.",
+      "prices": [
+        "from $4",
+        "from $110",
+        "$600",
+        "$110"
+      ],
+      "raw_price_text": "",
+      "capacity": [
+        28,
+        200,
+        220,
+        700,
+        2000
+      ],
+      "email": "",
+      "phone": "",
+      "images": [
+        "img_01.jpg",
+        "img_02.jpg",
+        "img_03.jpg",
+        "img_04.jpg",
+        "img_05.jpg",
+        "img_06.jpg",
+        "img_07.jpg",
+        "img_08.jpg",
+        "img_09.jpg",
+        "img_10.jpg"
+      ],
+      "folder": "/Users/a13462/Desktop/wedding_venues/Mykonos/VIBHŪ_Villas_Mykonos__Kalafati_Greece__Venue_",
+      "scraped_at": "2026-02-22T11:27:36.464996",
+      "status": "ok"
+    }
+  ]
+}

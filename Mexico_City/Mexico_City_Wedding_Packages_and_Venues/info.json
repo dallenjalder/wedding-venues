@@ -1,0 +1,28 @@
+{
+  "name": "Mexico City Wedding Packages and Venues",
+  "url": "https://www.destinationweddings.com/destinations/mexico/mexico-city",
+  "domain": "www.destinationweddings.com",
+  "snippet": "Top Mexico City wedding venues include <strong>Barcelo Mexico Reforma and Fiesta Inn Centro Historico</strong>. These venues combine stunning architecture, exceptional service, and comprehensive wedding packages to bring your vision to life.",
+  "description": "Plan the perfect destination wedding in Mexico City. Explore all-inclusive resorts, stunning venues, and custom packages. Bring your dream wedding to life!",
+  "prices": [
+    "$10,000",
+    "$40,000",
+    "$2,500",
+    "$500",
+    "$2500",
+    "$35,000",
+    "$8,910",
+    "$8,910,"
+  ],
+  "raw_price_text": "",
+  "capacity": [],
+  "email": "",
+  "phone": "50019699",
+  "images": [
+    "img_01.jpg",
+    "img_02.jpg"
+  ],
+  "folder": "/Users/a13462/Desktop/wedding_venues/Mexico_City/Mexico_City_Wedding_Packages_and_Venues",
+  "scraped_at": "2026-02-22T11:34:20.980592",
+  "status": "ok"
+}
